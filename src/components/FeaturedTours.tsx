@@ -47,7 +47,7 @@ const FeaturedTours = () => {
     thumbnails: ["/snorkel-1.jpg"],
     duration: "8 horas",
     level: "Todos los Niveles",
-    group: "8 personas",
+    group: "Hasta 8 personas",
     description: "Prepárate para flotar sin esfuerzo sobre un mundo secreto y vibrante. Te llevaremos en un cómodo paseo en barco a las bahías más protegidas y cristalinas de la costa, donde un verdadero acuario natural te espera justo debajo de la superficie. Deslízate en el agua cálida y observa un caleidoscopio de peces de colores nadar a tu alrededor, admira las fascinantes formaciones de coral y mantén los ojos abiertos para ver tortugas marinas y mantarrayas. Es una experiencia mágica y segura, perfecta para familias, principiantes y cualquiera que desee maravillarse con la belleza del océano sin complicaciones.",
     logistics: [
       "Transporte Cómodo: Te recogemos y te llevamos de vuelta.",
