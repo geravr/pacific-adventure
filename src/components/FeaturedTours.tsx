@@ -68,7 +68,11 @@ const FeaturedTours = () => {
     title: "Aventura Costera en Bici",
     subtitle: "Senderos y Secretos",
     mainImage: "/mountain-bike.jpg",
-    thumbnails: ["/mountain-bike.jpg"],
+    thumbnails: [
+      "/mountain-bike.jpg",
+      "/mountain-bike-2.jpg",
+      "/mountain-bike-3.jpg"
+    ],
     duration: "3.5 horas",
     level: "Todos los Niveles",
     group: "Grupos pequeños",
