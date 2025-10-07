@@ -29,6 +29,16 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
   
   const images = [tour.mainImage, ...tour.thumbnails.filter(img => img !== tour.mainImage)];
   
+  React.useEffect(() => {
+    if (!isOpen) return;
+    
+    const interval = setInterval(() => {
+      setCurrentImageIndex((prev) => (prev + 1) % images.length);
+    }, 4000);
+    
+    return () => clearInterval(interval);
+  }, [isOpen, images.length]);
+  
   const nextImage = () => {
     setCurrentImageIndex((prev) => (prev + 1) % images.length);
   };
@@ -48,7 +58,7 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
             src={images[currentImageIndex]}
             alt={tour.title}
             fill
-            className="object-cover"
+            className="object-cover transition-opacity duration-1000 ease-in-out"
             priority
           />
           <div className="absolute inset-0 bg-gradient-to-t from-gray-900 to-transparent opacity-70"></div>
