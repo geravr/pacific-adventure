@@ -37,6 +37,14 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
     setCurrentImageIndex((prev) => (prev - 1 + images.length) % images.length);
   };
 
+  React.useEffect(() => {
+    if (!isOpen) return;
+    const interval = setInterval(() => {
+      nextImage();
+    }, 4000);
+    return () => clearInterval(interval);
+  }, [isOpen, images.length]);
+
   return (
     <Dialog open={isOpen} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-3xl max-h-[90vh] w-[90vw] p-0 flex flex-col rounded-xl bg-gradient-to-br from-gray-900 to-gray-800 text-white border-none">
