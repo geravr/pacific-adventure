@@ -31,11 +31,11 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
 
   return (
     <Dialog open={isOpen} onOpenChange={onOpenChange}>
-      <DialogContent className="max-w-6xl max-h-[90vh] w-[90vw] p-0 overflow-y-auto rounded-lg bg-gray-900 text-white border-none">
+      <DialogContent className="max-w-6xl max-h-[90vh] w-[90vw] p-0 overflow-hidden rounded-lg bg-gray-900 text-white border-none">
         <DialogTitle className="sr-only">{tour.title}</DialogTitle>
-        <div className="flex flex-col md:flex-row min-h-full">
+        <div className="flex flex-col md:flex-row h-full">
           {/* Columna Izquierda: Galería de Imágenes */}
-          <div className="w-full md:w-2/5 h-64 md:h-auto bg-black relative flex-shrink-0">
+          <div className="w-full md:w-2/5 h-64 md:h-full bg-black relative flex-shrink-0">
             <Image
               src={mainImage}
               alt={tour.title}
@@ -66,7 +66,7 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
           </div>
 
           {/* Columna Derecha: Información */}
-          <div className="w-full md:w-3/5 p-8 flex flex-col">
+          <div className="w-full md:w-3/5 p-8 flex flex-col overflow-y-auto">
             <div className="flex-1">
               <h2 className="text-3xl md:text-4xl font-bold mb-2">{tour.title}</h2>
               <h3 className="text-xl text-cyan-400 mb-6">A la Caza de la Ola Perfecta</h3>
