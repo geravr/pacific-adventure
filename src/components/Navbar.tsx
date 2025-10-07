@@ -18,7 +18,7 @@ const Navbar = () => {
   }, []);
 
   return (
-    <nav className={`fixed top-0 w-full z-50 px-8 py-4 flex justify-between items-center bg-white text-black transition-shadow duration-300 ${scrolled ? "shadow-lg" : "shadow-sm"}`}>
+    <nav className={`fixed top-0 w-full z-50 px-8 py-4 flex justify-between items-center transition-all duration-300 ${scrolled ? "bg-white text-black shadow-lg" : "bg-transparent text-white"}`}>
       <Link href="/">
         <Image
           src="/logo-pacific-adventures.png"
@@ -34,7 +34,7 @@ const Navbar = () => {
         <Link href="/about" className="hover:text-orange-500 transition-colors">About Us</Link>
         <Link href="/contact" className="hover:text-orange-500 transition-colors">Contact</Link>
       </div>
-      <Button asChild className="bg-orange-500 hover:bg-orange-600 ml-4 md:ml-0">
+      <Button asChild className="bg-orange-500 hover:bg-orange-600 ml-4 md:ml-0 text-white">
         <Link href="/book">Book Now</Link>
       </Button>
     </nav>
