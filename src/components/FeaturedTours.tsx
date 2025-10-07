@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 
 const FeaturedTours = () => {
   const [isSurfariModalOpen, setIsSurfariModalOpen] = useState(false);
-  const [isDivingModalOpen, setIsDivingModalOpen] = useState(false);
+  const [isSnorkelModalOpen, setIsSnorkelModalOpen] = useState(false);
   const [isBikeModalOpen, setIsBikeModalOpen] = useState(false);
 
   const surfariTour = {
@@ -39,27 +39,28 @@ const FeaturedTours = () => {
     ]
   };
 
-  const divingTour = {
-    title: "Inmersión Abisal",
-    subtitle: "Secretos del Pacífico",
-    mainImage: "/reef-diving-1.jpg",
-    thumbnails: ["/reef-diving-1.jpg"],
-    duration: "4 horas",
-    level: "Certificación Open Water o superior",
-    group: "Máximo 4 personas",
-    description: "Sumérgete en un ecosistema vibrante donde el silencio solo es interrumpido por tu propia respiración. Esta no es una inmersión turística cualquiera; es una expedición guiada a los jardines de coral menos explorados, cuevas submarinas y paredes rocosas que son el hogar de una biodiversidad asombrosa. Nuestros maestros de buceo te llevarán a sus sitios favoritos, garantizando una experiencia segura, íntima y reveladora. Prepárate para flotar junto a tortugas marinas, explorar grietas llenas de langostas y maravillarte con la infinita paleta de colores de la vida marina.",
+  const snorkelTour = {
+    title: "Paraíso Submarino",
+    subtitle: "Una Aventura de Snorkel",
+    mainImage: "/snorkel-1.jpg",
+    thumbnails: ["/snorkel-1.jpg"],
+    duration: "8 horas",
+    level: "Todos los Niveles",
+    group: "Acompañamiento Personalizado",
+    description: "Prepárate para flotar sin esfuerzo sobre un mundo secreto y vibrante. Te llevaremos en un cómodo paseo en barco a las bahías más protegidas y cristalinas de la costa, donde un verdadero acuario natural te espera justo debajo de la superficie. Deslízate en el agua cálida y observa un caleidoscopio de peces de colores nadar a tu alrededor, admira las fascinantes formaciones de coral y mantén los ojos abiertos para ver tortugas marinas y mantarrayas. Es una experiencia mágica y segura, perfecta para familias, principiantes y cualquiera que desee maravillarse con la belleza del océano sin complicaciones.",
     logistics: [
-      "Transporte Marítimo: Embarcación rápida y cómoda para llegar a los puntos de buceo.",
-      "Maestro de Buceo Certificado: Guía experto en la topografía y fauna local.",
-      "Equipo Completo: Tanques, regulador, chaleco BCD, máscara y aletas (puedes traer el tuyo).",
-      "Hidratación y Snacks: Agua, fruta y snacks ligeros a bordo.",
-      "Seguro de Buceo: Cobertura de seguridad incluida para todos los participantes."
+      "Transporte Cómodo: Te recogemos y te llevamos de vuelta.",
+      "Paseo en Embarcación: Disfruta de las vistas de la costa desde el mar.",
+      "Equipo de Snorkel Profesional: Máscara, aletas y tubo, todo desinfectado y de alta calidad.",
+      "Comida Fresca 'Deli Costeña': Un almuerzo delicioso para recargar energías.",
+      "Barra Libre: Agua, bebidas hidratantes, cerveza y 'shots' para celebrar.",
+      "Zona de Playa: Incluimos sillas y sombrilla para tu comodidad."
     ],
     equipment: [
-      "Certificación de Buceo: Imprescindible presentar tu credencial (física o digital).",
       "Traje de Baño y Toalla.",
-      "Protección Solar Biodegradable: Para proteger tu piel y nuestros arrecifes.",
-      "Cámara Submarina (Opcional): Para capturar los recuerdos."
+      "Protección Solar Biodegradable: Cuidemos juntos el arrecife.",
+      "Cámara Acuática (Opcional): ¡No querrás olvidar estos colores!",
+      "Dinero Extra: Para propinas o souvenirs."
     ]
   };
 
@@ -96,10 +97,10 @@ const FeaturedTours = () => {
       alt: "Surfari Épico",
     },
     {
-      title: "Inmersión Abisal",
-      description: "Explora el universo submarino del Pacífico. Arrecifes, cuevas y vida marina espectacular.",
-      image: "/reef-diving-1.jpg",
-      alt: "Inmersión Abisal",
+      title: "Paraíso Submarino",
+      description: "Sumérgete en aguas cristalinas y descubre un mundo de peces de colores. ¡Diversión para todos!",
+      image: "/snorkel-1.jpg",
+      alt: "Paraíso Submarino",
     },
     {
       title: "Aventura Costera en Bici",
@@ -140,7 +141,7 @@ const FeaturedTours = () => {
                     <Button
                       variant="ghost"
                       className="text-orange-500 hover:text-orange-400 font-medium inline-flex items-center w-full justify-start"
-                      onClick={() => setIsDivingModalOpen(true)}
+                      onClick={() => setIsSnorkelModalOpen(true)}
                     >
                       Aprende más <span className="ml-1">→</span>
                     </Button>
@@ -165,9 +166,9 @@ const FeaturedTours = () => {
         tour={surfariTour}
       />
       <TourModal
-        isOpen={isDivingModalOpen}
-        onOpenChange={setIsDivingModalOpen}
-        tour={divingTour}
+        isOpen={isSnorkelModalOpen}
+        onOpenChange={setIsSnorkelModalOpen}
+        tour={snorkelTour}
       />
       <TourModal
         isOpen={isBikeModalOpen}
