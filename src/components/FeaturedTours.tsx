@@ -4,10 +4,10 @@ import Image from "next/image";
 const FeaturedTours = () => {
   const tours = [
     {
-      title: "Senderismo en Senderos Costeros",
-      description: "Descubre vistas impresionantes a lo largo de senderos costeros escénicos.",
-      image: "https://static.photos/landscape/2",
-      alt: "Senderismo en senderos costeros",
+      title: "Surfari Épico",
+      description: "Domina las olas del Pacífico. Excursiones a los mejores breaks para todos los niveles.",
+      image: "/featured-surf.png",
+      alt: "Surfari Épico",
     },
     {
       title: "Kayak en Lagos",
