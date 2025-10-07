@@ -200,7 +200,7 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
         <DialogFooter className="p-6 md:p-8 pt-0 flex flex-col md:flex-row gap-4 items-center border-t border-gray-700 bg-gray-800/50 flex-shrink-0">
           <div className="flex items-center gap-2 text-gray-300 md:mr-auto">
             <Calendar className="w-5 h-5 text-cyan-400" />
-            <span>Disponibilidad: Lun-Do.</span>
+            <span>Disponibilidad: Lunes a Domingo</span>
           </div>
           <Button className="w-full md:w-auto bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white text-lg font-semibold py-4 px-8 rounded-lg shadow-lg transition-all">
             ¡RESERVA TU LUGAR AHORA!
