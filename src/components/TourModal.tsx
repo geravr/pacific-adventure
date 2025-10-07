@@ -26,8 +26,6 @@ interface TourModalProps {
 export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
   const [activeTab, setActiveTab] = React.useState<'descripcion' | 'logistica' | 'equipo'>('descripcion');
   const [currentImageIndex, setCurrentImageIndex] = React.useState(0);
-  const [nextImageIndex, setNextImageIndex] = React.useState(0);
-  const [isTransitioning, setIsTransitioning] = React.useState(false);
   
   const images = [tour.mainImage, ...tour.thumbnails.filter(img => img !== tour.mainImage)];
   
@@ -35,26 +33,18 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
     if (!isOpen) return;
     
     const interval = setInterval(() => {
-      const next = (currentImageIndex + 1) % images.length;
-      setNextImageIndex(next);
-      setIsTransitioning(true);
-      setTimeout(() => {
-        setCurrentImageIndex(next);
-        setIsTransitioning(false);
-      }, 1000);
+      setCurrentImageIndex((prev) => (prev + 1) % images.length);
     }, 4000);
     
     return () => clearInterval(interval);
-  }, [isOpen, currentImageIndex, images.length]);
+  }, [isOpen, images.length]);
   
   const nextImage = () => {
-    const next = (currentImageIndex + 1) % images.length;
-    setCurrentImageIndex(next);
+    setCurrentImageIndex((prev) => (prev + 1) % images.length);
   };
   
   const prevImage = () => {
-    const prev = (currentImageIndex - 1 + images.length) % images.length;
-    setCurrentImageIndex(prev);
+    setCurrentImageIndex((prev) => (prev - 1 + images.length) % images.length);
   };
 
   return (
@@ -64,22 +54,18 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
         
         {/* Hero Image con Carrusel */}
         <div className="relative w-full !h-[300px] md:h-[50vh] flex-shrink-0">
-          <Image
-            src={images[currentImageIndex]}
-            alt={tour.title}
-            fill
-            className={`object-cover transition-opacity duration-1000 ease-in-out ${isTransitioning ? 'opacity-0' : 'opacity-100'}`}
-            priority
-          />
-          {isTransitioning && (
+          {images.map((src, index) => (
             <Image
-              src={images[nextImageIndex]}
+              key={src}
+              src={src}
               alt={tour.title}
               fill
-              className="object-cover opacity-100 transition-opacity duration-1000 ease-in-out"
+              className={`absolute inset-0 object-cover transition-opacity duration-1000 ${
+                index === currentImageIndex ? "opacity-100" : "opacity-0"
+              }`}
               priority
             />
-          )}
+          ))}
           <div className="absolute inset-0 bg-gradient-to-t from-gray-900 to-transparent opacity-70"></div>
           
           {/* Controles de Carrusel */}
