@@ -2,12 +2,14 @@ import Image from "next/image";
 
 const Hero = () => {
   return (
-    <section
-      className="relative h-screen bg-cover bg-center bg-no-repeat flex items-center justify-center text-center px-4"
-      style={{
-        backgroundImage: "url('https://static.photos/landscape/1')",
-      }}
-    >
+    <section className="relative h-screen bg-cover bg-center bg-no-repeat flex items-center justify-center text-center px-4">
+      <Image
+        src="/hero-home.png"
+        alt="Hero image of surfing adventure"
+        fill
+        className="object-cover"
+        priority
+      />
       <div className="absolute inset-0 bg-black/10" />
       <div className="relative z-10 text-white max-w-4xl mx-auto">
         <h1 className="text-4xl md:text-6xl font-bold mb-4 leading-tight">
