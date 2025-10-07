@@ -11,6 +11,7 @@ const FeaturedTours = () => {
 
   const surfariTour = {
     title: "Surfari Épico",
+    subtitle: "A la Caza de la Ola Perfecta",
     mainImage: "/surfari-1.jpg",
     thumbnails: [
       "/surfari-1.jpg",
@@ -19,7 +20,7 @@ const FeaturedTours = () => {
     ],
     duration: "10 Horas",
     level: "Avanzado",
-    group: "Grupo Reducido",
+    group: "Reducido",
     description: "Esto no es una simple lección de surf; es una odisea de un día completo dedicada a encontrar las mejores y más legendarias olas de la Costalegre. Nuestros guías locales expertos, verdaderos conocedores del litoral, te llevarán a point breaks secretos y playas solitarias que no aparecen en los mapas. Usamos nuestro conocimiento de las mareas, el viento y el oleaje para asegurarnos de que estés en el lugar correcto en el momento perfecto. Prepárate para una jornada intensa de surf, exploración y pura adrenalina.",
     logistics: [
       "Transporte 4x4: Acceso a playas remotas y terrenos difíciles.",
@@ -46,13 +47,13 @@ const FeaturedTours = () => {
     {
       title: "Kayak en Lagos",
       description: "Experimenta aguas tranquilas y lagos de color esmeralda cristalinos.",
-      image: "https://static.photos/water/1",
+      image: "/surfari-2.jpg",
       alt: "Kayak en lagos",
     },
     {
       title: "Surf al Atardecer",
       description: "Surfea las olas mientras el sol se pone en el horizonte.",
-      image: "https://static.photos/ocean/1",
+      image: "/surfari-3.jpg",
       alt: "Surf al atardecer",
     },
   ];
@@ -85,7 +86,11 @@ const FeaturedTours = () => {
                       Aprende más <span className="ml-1">→</span>
                     </Button>
                   ) : (
-                    <Link href="#" className="text-orange-500 hover:text-orange-400 font-medium inline-flex items-center">
+                    <Link 
+                      href="#" 
+                      className="text-orange-500 hover:text-orange-400 font-medium inline-flex items-center"
+                      aria-label={`Aprende más sobre ${tour.title}`}
+                    >
                       Aprende más <span className="ml-1">→</span>
                     </Link>
                   )}
