@@ -17,30 +17,36 @@ const Hero = () => {
     <section className="relative h-screen flex items-center justify-center text-center px-4 overflow-hidden">
       {/* Carrusel de fondos */}
       <div className="absolute inset-0">
-        {/* Slide 0: Imagen estática */}
-        <div className={`absolute inset-0 transition-opacity duration-1000 ${currentIndex === 0 ? 'opacity-100' : 'opacity-0'}`}>
-          <Image
-            src="/hero-home.png"
-            alt="Imagen hero de aventura de surf"
-            fill
-            className="object-cover"
-            priority
-          />
-        </div>
-        {/* Slide 1: Video de mountain bike */}
+        {/* Slide 0: Video surf */}
         <video
-          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${currentIndex === 1 ? 'opacity-100' : 'opacity-0'}`}
-          src="/videos/mountain-bike.mp4"
+          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${
+            currentIndex === 0 ? "opacity-100" : "opacity-0"
+          }`}
+          src="/videos/surfing.mp4"
           autoPlay
           loop
           muted
           preload="auto"
           playsInline
         />
-        {/* Slide 2: Video de reef diving */}
+        {/* Slide 1: Video de reef diving */}
         <video
-          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${currentIndex === 2 ? 'opacity-100' : 'opacity-0'}`}
+          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${
+            currentIndex === 1 ? "opacity-100" : "opacity-0"
+          }`}
           src="/videos/reef-diving.mp4"
+          autoPlay
+          loop
+          muted
+          preload="auto"
+          playsInline
+        />
+        {/* Slide 2: Video de mountain bike */}
+        <video
+          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${
+            currentIndex === 2 ? "opacity-100" : "opacity-0"
+          }`}
+          src="/videos/mountain-bike.mp4"
           autoPlay
           loop
           muted
@@ -56,7 +62,10 @@ const Hero = () => {
         <h1 className="text-4xl md:text-6xl font-bold mb-4 leading-tight">
           Tu Próxima Aventura en la Naturaleza Te Espera
         </h1>
-        <p className="text-lg md:text-2xl">Déjanos guiarte a través de los destinos más impresionantes del Pacífico.</p>
+        <p className="text-lg md:text-2xl">
+          Déjanos guiarte a través de los destinos más impresionantes del
+          Pacífico.
+        </p>
       </div>
     </section>
   );
