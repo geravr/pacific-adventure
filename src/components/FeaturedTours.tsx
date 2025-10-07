@@ -44,8 +44,8 @@ const FeaturedTours = () => {
     mainImage: "/reef-diving-1.jpg",
     thumbnails: ["/reef-diving-1.jpg"],
     duration: "4 horas",
-    level: "Certificación Open Water o superior",
-    group: "Máximo 4 personas",
+    level: "Open Water o superior",
+    group: "4 personas",
     description: "Sumérgete en un ecosistema vibrante donde el silencio solo es interrumpido por tu propia respiración. Esta no es una inmersión turística cualquiera; es una expedición guiada a los jardines de coral menos explorados, cuevas submarinas y paredes rocosas que son el hogar de una biodiversidad asombrosa. Nuestros maestros de buceo te llevarán a sus sitios favoritos, garantizando una experiencia segura, íntima y reveladora. Prepárate para flotar junto a tortugas marinas, explorar grietas llenas de langostas y maravillarte con la infinita paleta de colores de la vida marina.",
     logistics: [
       "Transporte Marítimo: Embarcación rápida y cómoda para llegar a los puntos de buceo.",
