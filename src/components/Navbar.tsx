@@ -21,11 +21,11 @@ const Navbar = () => {
     <nav className={`fixed top-0 w-full z-50 px-8 py-4 flex justify-between items-center transition-all duration-300 ${scrolled ? "bg-white text-black shadow-lg" : "bg-transparent text-white"}`}>
       <Link href="/">
         <Image
-          src="/logo-pacific-adventures.png"
+          src={scrolled ? "/logo-perfil-pacific-adventures.png" : "/logo-pacific-adventures.png"}
           alt="Pacific Adventures"
-          width={200}
-          height={60}
-          className="object-contain"
+          width={scrolled ? 50 : 200}
+          height={scrolled ? 50 : 60}
+          className="object-contain transition-all duration-300"
         />
       </Link>
       <div className="hidden md:flex space-x-8 items-center">
