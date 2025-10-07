@@ -132,14 +132,14 @@ const FeaturedTours = () => {
           <p className="text-center text-gray-300 mb-12 max-w-2xl mx-auto">Aventuras seleccionadas para el explorador moderno.</p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
             {tours.map((tour, index) => (
-              <div key={index} className="bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group">
+              <div key={index} className="bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
                 {/* Hero Image with Overlay and Title */}
-                <div className="relative h-48 md:h-56">
+                <div className="relative h-48 md:h-56 overflow-hidden">
                   <Image
                     src={tour.image}
                     alt={tour.alt}
                     fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="object-cover group-hover:scale-102 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 p-4 md:p-6">
