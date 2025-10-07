@@ -18,7 +18,7 @@ const Navbar = () => {
   }, []);
 
   return (
-    <nav className={`fixed top-0 w-full z-50 px-8 py-4 flex justify-between items-center transition-all duration-300 ${scrolled ? "bg-white text-black shadow-lg" : "bg-transparent text-white"}`}>
+    <nav className={`fixed top-0 w-full z-50 px-8 py-4 flex justify-between items-center transition-all duration-300 ${scrolled ? "bg-black/80 text-white shadow-lg backdrop-blur-sm" : "bg-transparent text-white"}`}>
       <Link href="/">
         <Image
           src={scrolled ? "/logo-perfil-pacific-adventures.png" : "/logo-pacific-adventures.png"}
