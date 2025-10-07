@@ -1,0 +1,44 @@
+"use client";
+
+import { useState, useEffect } from "react";
+import Link from "next/link";
+import Image from "next/image";
+import { Button } from "@/components/ui/button";
+
+const Navbar = () => {
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 0);
+    };
+    window.addEventListener("scroll", handleScroll);
+    handleScroll();
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  return (
+    <nav className={`fixed top-0 w-full z-50 px-8 py-4 flex justify-between items-center bg-white text-black transition-shadow duration-300 ${scrolled ? "shadow-lg" : "shadow-sm"}`}>
+      <Link href="/">
+        <Image
+          src="/logo-pacific-adventures.png"
+          alt="Pacific Adventures"
+          width={200}
+          height={60}
+          className="object-contain"
+        />
+      </Link>
+      <div className="hidden md:flex space-x-8 items-center">
+        <Link href="/" className="hover:text-orange-500 transition-colors">Home</Link>
+        <Link href="/tours" className="hover:text-orange-500 transition-colors">Tours</Link>
+        <Link href="/about" className="hover:text-orange-500 transition-colors">About Us</Link>
+        <Link href="/contact" className="hover:text-orange-500 transition-colors">Contact</Link>
+      </div>
+      <Button asChild className="bg-orange-500 hover:bg-orange-600 ml-4 md:ml-0">
+        <Link href="/book">Book Now</Link>
+      </Button>
+    </nav>
+  );
+};
+
+export default Navbar;
