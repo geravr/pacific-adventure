@@ -6,19 +6,19 @@ const FeaturedTours = () => {
     {
       title: "Hike Coastal Trails",
       description: "Discover breathtaking views along scenic coastal paths.",
-      image: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      image: "https://static.photos/landscape/2",
       alt: "Hike coastal trails",
     },
     {
       title: "Lake Kayaking",
       description: "Experience tranquil waters and emerald clear lakes.",
-      image: "https://images.unsplash.com/photo-1572492762274-b5e4e4e64e5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      image: "https://static.photos/water/1",
       alt: "Lake kayaking",
     },
     {
       title: "Sunset Surfing",
       description: "Ride the waves as the sun sets on the horizon.",
-      image: "https://images.unsplash.com/photo-1507277320069-c91865077a06?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+      image: "https://static.photos/ocean/1",
       alt: "Sunset surfing",
     },
   ];
