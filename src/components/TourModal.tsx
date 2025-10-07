@@ -56,7 +56,7 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
             src={images[currentImageIndex]}
             alt={tour.title}
             fill
-            className="object-cover transition-opacity duration-500 ease-in-out"
+            className="object-cover"
             priority
           />
           <div className="absolute inset-0 bg-gradient-to-t from-gray-900 to-transparent opacity-70"></div>
