@@ -66,7 +66,7 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
           </div>
 
           {/* Columna Derecha: Información */}
-          <div className="w-full md:w-3/5 p-8 flex flex-col h-full overflow-hidden">
+          <div className="w-full md:w-3/5 p-8 flex flex-col h-full">
             <div className="flex-1 overflow-y-auto pr-2">
               <h2 className="text-3xl md:text-4xl font-bold mb-2">{tour.title}</h2>
               <h3 className="text-xl text-cyan-400 mb-6">A la Caza de la Ola Perfecta</h3>
