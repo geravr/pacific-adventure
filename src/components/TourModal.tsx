@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import { Clock, Waves, Users } from "lucide-react";
-import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 
@@ -31,11 +31,11 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
 
   return (
     <Dialog open={isOpen} onOpenChange={onOpenChange}>
-      <DialogContent className="max-w-6xl max-h-[90vh] w-[90vw] p-0 overflow-hidden rounded-lg bg-gray-900 text-white border-none">
+      <DialogContent className="max-w-6xl max-h-[90vh] w-[90vw] p-0 overflow-y-auto rounded-lg bg-gray-900 text-white border-none">
         <DialogTitle className="sr-only">{tour.title}</DialogTitle>
-        <div className="flex flex-col md:flex-row h-full">
+        <div className="flex flex-col md:flex-row min-h-full">
           {/* Columna Izquierda: Galería de Imágenes */}
-          <div className="w-full md:w-2/5 h-[40vh] md:h-full bg-black relative overflow-hidden">
+          <div className="w-full md:w-2/5 h-64 md:h-auto bg-black relative flex-shrink-0">
             <Image
               src={mainImage}
               alt={tour.title}
@@ -66,8 +66,8 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
           </div>
 
           {/* Columna Derecha: Información */}
-          <div className="w-full md:w-3/5 p-8 flex flex-col h-full">
-            <div className="flex-1 overflow-y-auto pr-2">
+          <div className="w-full md:w-3/5 p-8 flex flex-col">
+            <div className="flex-1">
               <h2 className="text-3xl md:text-4xl font-bold mb-2">{tour.title}</h2>
               <h3 className="text-xl text-cyan-400 mb-6">A la Caza de la Ola Perfecta</h3>
 
@@ -118,7 +118,7 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
             </div>
 
             {/* Footer fijo con CTA */}
-            <div className="mt-4 border-t border-gray-800 p-4 shrink-0">
+            <div className="border-t border-gray-800 p-4 shrink-0">
               <Button className="w-full bg-orange-500 hover:bg-orange-600 text-white text-lg font-semibold py-4 rounded-md">
                 ¡RESERVA TU LUGAR AHORA!
               </Button>
