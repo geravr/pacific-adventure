@@ -9,6 +9,7 @@ import { Button } from "@/components/ui/button";
 const FeaturedTours = () => {
   const [isSurfariModalOpen, setIsSurfariModalOpen] = useState(false);
   const [isDivingModalOpen, setIsDivingModalOpen] = useState(false);
+  const [isBikeModalOpen, setIsBikeModalOpen] = useState(false);
 
   const surfariTour = {
     title: "Surfari Épico",
@@ -44,8 +45,8 @@ const FeaturedTours = () => {
     mainImage: "/reef-diving-1.jpg",
     thumbnails: ["/reef-diving-1.jpg"],
     duration: "4 horas",
-    level: "Open Water o superior",
-    group: "4 personas",
+    level: "Certificación Open Water o superior",
+    group: "Máximo 4 personas",
     description: "Sumérgete en un ecosistema vibrante donde el silencio solo es interrumpido por tu propia respiración. Esta no es una inmersión turística cualquiera; es una expedición guiada a los jardines de coral menos explorados, cuevas submarinas y paredes rocosas que son el hogar de una biodiversidad asombrosa. Nuestros maestros de buceo te llevarán a sus sitios favoritos, garantizando una experiencia segura, íntima y reveladora. Prepárate para flotar junto a tortugas marinas, explorar grietas llenas de langostas y maravillarte con la infinita paleta de colores de la vida marina.",
     logistics: [
       "Transporte Marítimo: Embarcación rápida y cómoda para llegar a los puntos de buceo.",
@@ -59,6 +60,31 @@ const FeaturedTours = () => {
       "Traje de Baño y Toalla.",
       "Protección Solar Biodegradable: Para proteger tu piel y nuestros arrecifes.",
       "Cámara Submarina (Opcional): Para capturar los recuerdos."
+    ]
+  };
+
+  const bikeTour = {
+    title: "Aventura Costera en Bici",
+    subtitle: "Senderos y Secretos",
+    mainImage: "/mountain-bike.jpg",
+    thumbnails: ["/mountain-bike.jpg"],
+    duration: "3.5 horas",
+    level: "Todos los Niveles",
+    group: "Grupos pequeños",
+    description: "Siente la libertad de explorar la Costalegre sobre dos ruedas. Este tour es una invitación a desconectarte del ruido y conectar con la esencia de la región a un ritmo perfecto. Pedalea por senderos de tierra que serpentean junto al mar, atraviesa arroyos en la selva baja y descubre las coloridas calles de pueblos locales que pocos visitan. Nuestro guía adaptará la ruta a tu energía y tus intereses, mostrándote los mejores lugares para tomar fotos, disfrutar de una vista espectacular o incluso detenerte por un coco frío en una playa escondida.",
+    logistics: [
+      "Bicicleta de Montaña Lista: Perfectamente ajustada y lista para rodar.",
+      "Guía Local Amistoso: No solo te guiará por el camino, sino que te contará las historias del lugar.",
+      "Hidratación Constante: Agua y bebidas rehidratantes para el camino.",
+      "Snacks Energéticos: Fruta y snacks para recargar baterías.",
+      "Paseo en Panga (Opcional): Para la famosa 'Ruta del Faro', cruzaremos la bahía en lancha."
+    ],
+    equipment: [
+      "Ropa Deportiva Cómoda: Ligera y transpirable.",
+      "Calzado Cerrado: Tenis o calzado similar.",
+      "Protección Solar: Bloqueador, gafas de sol y gorra.",
+      "Cámara o Teléfono: ¡Querrás capturar las vistas!",
+      "Dinero Extra: Para algún antojito local o souvenir."
     ]
   };
 
@@ -76,10 +102,10 @@ const FeaturedTours = () => {
       alt: "Inmersión Abisal",
     },
     {
-      title: "Surf al Atardecer",
-      description: "Surfea las olas mientras el sol se pone en el horizonte.",
-      image: "/surfari-3.jpg",
-      alt: "Surf al atardecer",
+      title: "Aventura Costera en Bici",
+      description: "Explora senderos escénicos, pueblos pintorescos y playas secretas a tu propio ritmo.",
+      image: "/mountain-bike.jpg",
+      alt: "Aventura Costera en Bici",
     },
   ];
 
@@ -119,13 +145,13 @@ const FeaturedTours = () => {
                       Aprende más <span className="ml-1">→</span>
                     </Button>
                   ) : (
-                    <Link 
-                      href="#" 
-                      className="text-orange-500 hover:text-orange-400 font-medium inline-flex items-center"
-                      aria-label={`Aprende más sobre ${tour.title}`}
+                    <Button
+                      variant="ghost"
+                      className="text-orange-500 hover:text-orange-400 font-medium inline-flex items-center w-full justify-start"
+                      onClick={() => setIsBikeModalOpen(true)}
                     >
                       Aprende más <span className="ml-1">→</span>
-                    </Link>
+                    </Button>
                   )}
                 </div>
               </div>
@@ -142,6 +168,11 @@ const FeaturedTours = () => {
         isOpen={isDivingModalOpen}
         onOpenChange={setIsDivingModalOpen}
         tour={divingTour}
+      />
+      <TourModal
+        isOpen={isBikeModalOpen}
+        onOpenChange={setIsBikeModalOpen}
+        tour={bikeTour}
       />
     </>
   );
