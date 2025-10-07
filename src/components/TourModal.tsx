@@ -42,12 +42,13 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
               className="object-cover"
               priority
             />
-            <div className="absolute bottom-4 left-4 right-4 flex gap-2 overflow-x-auto pb-2">
+            {/* Thumbnails apilados verticalmente */}
+            <div className="absolute md:left-2 top-1/2 -translate-y-1/2 w-16 md:w-20 flex flex-col gap-2 overflow-y-auto max-h-[60%] pb-2 md:pb-0">
               {tour.thumbnails.map((thumb, index) => (
                 <button
                   key={index}
                   onClick={() => handleThumbnailClick(thumb)}
-                  className={`flex-shrink-0 w-20 h-20 rounded-md overflow-hidden border-2 transition-all ${
+                  className={`flex-shrink-0 w-16 h-16 md:w-20 md:h-20 rounded-md overflow-hidden border-2 transition-all ${
                     mainImage === thumb ? "border-cyan-400" : "border-gray-700 hover:border-gray-600"
                   }`}
                 >
@@ -56,7 +57,7 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
                     alt={`${tour.title} thumbnail ${index + 1}`}
                     width={80}
                     height={80}
-                    className="object-cover"
+                    className="object-cover w-full h-full"
                   />
                 </button>
               ))}
@@ -64,8 +65,8 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
           </div>
 
           {/* Columna Derecha: Información */}
-          <div className="w-full md:w-3/5 p-8 flex flex-col justify-between">
-            <div>
+          <div className="w-full md:w-3/5 p-8 flex flex-col h-full">
+            <div className="flex-1 overflow-y-auto pr-2">
               <h2 className="text-3xl md:text-4xl font-bold mb-2">{tour.title}</h2>
               <h3 className="text-xl text-cyan-400 mb-6">A la Caza de la Ola Perfecta</h3>
 
@@ -115,8 +116,8 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
               </div>
             </div>
 
-            {/* Botón CTA */}
-            <Button className="w-full bg-orange-500 hover:bg-orange-600 text-white text-lg font-semibold py-4 rounded-md">
+            {/* Botón CTA fijo al final */}
+            <Button className="w-full bg-orange-500 hover:bg-orange-600 text-white text-lg font-semibold py-4 rounded-md mt-4 sticky bottom-0">
               ¡RESERVA TU LUGAR AHORA!
             </Button>
           </div>
