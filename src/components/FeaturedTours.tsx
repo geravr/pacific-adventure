@@ -174,26 +174,26 @@ const FeaturedTours = () => {
                   {index === 0 ? (
                     <Button
                       variant="ghost"
-                      className="w-full justify-start text-orange-400 hover:text-orange-300 border border-orange-500/30 bg-gradient-to-r from-orange-500/10 to-orange-600/10 hover:from-orange-500/20 hover:to-orange-600/20 transition-all font-medium"
+                      className="w-full justify-start text-white border border-orange-500/30 bg-gradient-to-r from-orange-500/20 to-orange-600/20 hover:from-orange-500/40 hover:to-orange-600/40 hover:text-white/90 transition-all font-medium"
                       onClick={() => setIsSurfariModalOpen(true)}
                     >
-                      Aprende más <span className="ml-auto">→</span>
+                      Ver detalles <span className="ml-auto">→</span>
                     </Button>
                   ) : index === 1 ? (
                     <Button
                       variant="ghost"
-                      className="w-full justify-start text-orange-400 hover:text-orange-300 border border-orange-500/30 bg-gradient-to-r from-orange-500/10 to-orange-600/10 hover:from-orange-500/20 hover:to-orange-600/20 transition-all font-medium"
+                      className="w-full justify-start text-white border border-orange-500/30 bg-gradient-to-r from-orange-500/20 to-orange-600/20 hover:from-orange-500/40 hover:to-orange-600/40 hover:text-white/90 transition-all font-medium"
                       onClick={() => setIsSnorkelModalOpen(true)}
                     >
-                      Aprende más <span className="ml-auto">→</span>
+                      Ver detalles <span className="ml-auto">→</span>
                     </Button>
                   ) : (
                     <Button
                       variant="ghost"
-                      className="w-full justify-start text-orange-400 hover:text-orange-300 border border-orange-500/30 bg-gradient-to-r from-orange-500/10 to-orange-600/10 hover:from-orange-500/20 hover:to-orange-600/20 transition-all font-medium"
+                      className="w-full justify-start text-white border border-orange-500/30 bg-gradient-to-r from-orange-500/20 to-orange-600/20 hover:from-orange-500/40 hover:to-orange-600/40 hover:text-white/90 transition-all font-medium"
                       onClick={() => setIsBikeModalOpen(true)}
                     >
-                      Aprende más <span className="ml-auto">→</span>
+                      Ver detalles <span className="ml-auto">→</span>
                     </Button>
                   )}
                 </div>
