@@ -14,8 +14,8 @@ const FeaturedTours = () => {
     mainImage: "/featured-surf.png",
     thumbnails: [
       "/featured-surf.png",
-      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop",
-      "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=300&fit=crop"
+      "/surfari-2.jpg",
+      "/surfari-3.jpg"
     ],
     duration: "10 Horas",
     level: "Avanzado",
