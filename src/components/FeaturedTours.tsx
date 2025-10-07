@@ -6,7 +6,7 @@ const FeaturedTours = () => {
     {
       title: "Surfari Épico",
       description: "Domina las olas del Pacífico. Excursiones a los mejores breaks para todos los niveles.",
-      image: "/featured-surf.png",
+      image: "/featured-surf.jpg",
       alt: "Surfari Épico",
     },
     {
@@ -42,7 +42,7 @@ const FeaturedTours = () => {
                 <h3 className="text-xl md:text-2xl font-semibold mb-2">{tour.title}</h3>
                 <p className="text-gray-300 mb-4">{tour.description}</p>
                 <Link href="#" className="text-orange-500 hover:text-orange-400 font-medium inline-flex items-center">
-                  Aprende más <span className="ml-1">→</span>
+                  Ver detalles <span className="ml-1">→</span>
                 </Link>
               </div>
             </div>
