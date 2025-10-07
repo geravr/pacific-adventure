@@ -10,7 +10,10 @@ const Hero = () => {
         className="object-cover"
         priority
       />
-      <div className="absolute inset-0 bg-black/10" />
+      {/* Gradiente de sombreado en la parte superior que se desvanece hasta la mitad */}
+      <div className="absolute top-0 left-0 w-full h-[50vh] bg-gradient-to-b from-black/30 via-black/10 to-transparent z-5" />
+      {/* Overlay uniforme para el resto de la sección */}
+      <div className="absolute inset-0 bg-black/10 z-5" />
       <div className="relative z-10 text-white max-w-4xl mx-auto">
         <h1 className="text-4xl md:text-6xl font-bold mb-4 leading-tight">
           Tu Próxima Aventura en la Naturaleza Te Espera
