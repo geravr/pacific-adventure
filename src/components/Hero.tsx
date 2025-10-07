@@ -1,17 +1,55 @@
+"use client";
+
+import { useState, useEffect } from "react";
 import Image from "next/image";
 
 const Hero = () => {
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentIndex((prev) => (prev + 1) % 3);
+    }, 4000);
+    return () => clearInterval(interval);
+  }, []);
+
   return (
-    <section className="relative h-screen bg-cover bg-center bg-no-repeat flex items-center justify-center text-center px-4">
-      <Image
-        src="/hero-home.png"
-        alt="Imagen hero de aventura de surf"
-        fill
-        className="object-cover"
-        priority
-      />
+    <section className="relative h-screen flex items-center justify-center text-center px-4 overflow-hidden">
+      {/* Carrusel de fondos */}
+      <div className="absolute inset-0">
+        {/* Slide 0: Imagen estática */}
+        <div className={`absolute inset-0 transition-opacity duration-1000 ${currentIndex === 0 ? 'opacity-100' : 'opacity-0'}`}>
+          <Image
+            src="/hero-home.png"
+            alt="Imagen hero de aventura de surf"
+            fill
+            className="object-cover"
+            priority
+          />
+        </div>
+        {/* Slide 1: Video de mountain bike */}
+        <video
+          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${currentIndex === 1 ? 'opacity-100' : 'opacity-0'}`}
+          src="/videos/mountain-bike.mp4"
+          autoPlay
+          loop
+          muted
+          preload="auto"
+          playsInline
+        />
+        {/* Slide 2: Video de reef diving */}
+        <video
+          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${currentIndex === 2 ? 'opacity-100' : 'opacity-0'}`}
+          src="/videos/reef-diving.mp4"
+          autoPlay
+          loop
+          muted
+          preload="auto"
+          playsInline
+        />
+      </div>
       {/* Gradiente de sombreado en la parte superior que se desvanece hasta la mitad */}
-      <div className="absolute top-0 left-0 w-full h-[50vh] bg-gradient-to-b from-black/50 via-black/10 to-transparent z-5" />
+      <div className="absolute top-0 left-0 w-full h-[50vh] bg-gradient-to-b from-black/30 via-black/10 to-transparent z-5" />
       {/* Overlay uniforme para el resto de la sección */}
       <div className="absolute inset-0 bg-black/10 z-5" />
       <div className="relative z-10 text-white max-w-4xl mx-auto">
