@@ -23,8 +23,8 @@ const Navbar = () => {
         <Image
           src={scrolled ? "/logo-perfil-pacific-adventures.png" : "/logo-pacific-adventures.png"}
           alt="Pacific Adventures"
-          width={scrolled ? 50 : 200}
-          height={scrolled ? 50 : 60}
+          width={scrolled ? 50 : 160}
+          height={scrolled ? 50 : 48}
           className="object-contain transition-all duration-300"
         />
       </Link>
