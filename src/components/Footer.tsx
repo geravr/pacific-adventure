@@ -11,7 +11,7 @@ const Footer = () => {
           height={45}
           className="object-contain"
         />
-        <p className="text-gray-300 text-center md:text-right">Pacific&apos;s most stunning destinations</p>
+        <p className="text-gray-300 text-center md:text-right">Los destinos más impresionantes del Pacífico</p>
       </div>
       <div className="text-center text-gray-400 mt-4 border-t border-gray-800 pt-4">
         © 2024 Pacific Adventures.

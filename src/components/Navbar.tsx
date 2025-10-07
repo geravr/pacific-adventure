@@ -29,13 +29,13 @@ const Navbar = () => {
         />
       </Link>
       <div className="hidden md:flex space-x-8 items-center">
-        <Link href="/" className="hover:text-orange-500 transition-colors">Home</Link>
+        <Link href="/" className="hover:text-orange-500 transition-colors">Inicio</Link>
         <Link href="/tours" className="hover:text-orange-500 transition-colors">Tours</Link>
-        <Link href="/about" className="hover:text-orange-500 transition-colors">About Us</Link>
-        <Link href="/contact" className="hover:text-orange-500 transition-colors">Contact</Link>
+        <Link href="/about" className="hover:text-orange-500 transition-colors">Sobre Nosotros</Link>
+        <Link href="/contact" className="hover:text-orange-500 transition-colors">Contacto</Link>
       </div>
       <Button asChild className="bg-orange-500 hover:bg-orange-600 ml-4 md:ml-0 text-white">
-        <Link href="/book">Book Now</Link>
+        <Link href="/book">Reserva Ahora</Link>
       </Button>
     </nav>
   );

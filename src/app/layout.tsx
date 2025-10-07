@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: "Pacific Adventures",
-  description: "Your Next Adventure in Nature Awaits. Let us guide you through the Pacific&apos;s most stunning destinations.",
+  description: "Tu Próxima Aventura en la Naturaleza Te Espera. Déjanos guiarte a través de los destinos más impresionantes del Pacífico.",
 };
 
 export default function RootLayout({
@@ -14,7 +14,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="es">
       <body className={`antialiased`}>
         <Navbar />
         <main>{children}</main>
