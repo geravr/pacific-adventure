@@ -11,9 +11,9 @@ const FeaturedTours = () => {
 
   const surfariTour = {
     title: "Surfari Épico",
-    mainImage: "/featured-surf.png",
+    mainImage: "/surfari-1.jpg",
     thumbnails: [
-      "/featured-surf.png",
+      "/surfari-1.jpg",
       "/surfari-2.jpg",
       "/surfari-3.jpg"
     ],
@@ -40,7 +40,7 @@ const FeaturedTours = () => {
     {
       title: "Surfari Épico",
       description: "Domina las olas del Pacífico. Excursiones a los mejores breaks para todos los niveles.",
-      image: "/featured-surf.png",
+      image: "/surfari-1.jpg",
       alt: "Surfari Épico",
     },
     {
