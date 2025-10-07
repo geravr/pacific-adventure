@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { TourModal } from "./TourModal";
 import { Button } from "@/components/ui/button";
+import { Clock, Waves } from "lucide-react";
 
 const FeaturedTours = () => {
   const [isSurfariModalOpen, setIsSurfariModalOpen] = useState(false);
@@ -96,21 +97,30 @@ const FeaturedTours = () => {
   const tours = [
     {
       title: "Surfari Épico",
+      subtitle: "A la Caza de la Ola Perfecta",
       description: "Domina las olas del Pacífico. Excursiones a los mejores breaks para todos los niveles.",
       image: "/surfari-1.jpg",
       alt: "Surfari Épico",
+      duration: "10 Horas",
+      level: "Avanzado",
     },
     {
       title: "Paraíso Submarino",
+      subtitle: "Una Aventura de Snorkel",
       description: "Sumérgete en aguas cristalinas y descubre un mundo de peces de colores. ¡Diversión para todos!",
       image: "/snorkel-1.jpg",
       alt: "Paraíso Submarino",
+      duration: "8 horas",
+      level: "Todos los Niveles",
     },
     {
       title: "Aventura Costera en Bici",
+      subtitle: "Senderos y Secretos",
       description: "Explora senderos escénicos, pueblos pintorescos y playas secretas a tu propio ritmo.",
       image: "/mountain-bike.jpg",
       alt: "Aventura Costera en Bici",
+      duration: "3.5 horas",
+      level: "Todos los Niveles",
     },
   ];
 
@@ -122,40 +132,68 @@ const FeaturedTours = () => {
           <p className="text-center text-gray-300 mb-12 max-w-2xl mx-auto">Aventuras seleccionadas para el explorador moderno.</p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
             {tours.map((tour, index) => (
-              <div key={index} className="bg-gray-900 rounded-lg overflow-hidden">
-                <Image
-                  src={tour.image}
-                  alt={tour.alt}
-                  width={400}
-                  height={250}
-                  className="w-full h-48 object-cover"
-                />
-                <div className="p-6">
-                  <h3 className="text-xl md:text-2xl font-semibold mb-2">{tour.title}</h3>
-                  <p className="text-gray-300 mb-4">{tour.description}</p>
+              <div key={index} className="bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 group">
+                {/* Hero Image with Overlay and Title */}
+                <div className="relative h-48 md:h-56">
+                  <Image
+                    src={tour.image}
+                    alt={tour.alt}
+                    fill
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+                  <div className="absolute bottom-0 left-0 right-0 p-4 md:p-6">
+                    <h3 className="text-xl md:text-2xl font-bold text-white mb-1">{tour.title}</h3>
+                    <p className="text-cyan-400 text-sm md:text-base">{tour.subtitle}</p>
+                  </div>
+                </div>
+                
+                {/* Key Info Bar */}
+                <div className="p-4 md:p-6 bg-gray-800/50">
+                  <div className="flex items-center justify-between mb-4">
+                    <div className="flex items-center gap-3">
+                      <Clock className="w-5 h-5 text-cyan-400" />
+                      <div>
+                        <p className="text-xs text-gray-400">Duración</p>
+                        <p className="font-medium text-white">{tour.duration}</p>
+                      </div>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <Waves className="w-5 h-5 text-cyan-400" />
+                      <div>
+                        <p className="text-xs text-gray-400">Nivel</p>
+                        <p className="font-medium text-white">{tour.level}</p>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  {/* Description */}
+                  <p className="text-gray-300 mb-6 leading-relaxed">{tour.description}</p>
+                  
+                  {/* Enhanced CTA Button */}
                   {index === 0 ? (
                     <Button
                       variant="ghost"
-                      className="text-orange-500 hover:text-orange-400 font-medium inline-flex items-center w-full justify-start"
+                      className="w-full justify-start text-orange-400 hover:text-orange-300 border border-orange-500/30 bg-gradient-to-r from-orange-500/10 to-orange-600/10 hover:from-orange-500/20 hover:to-orange-600/20 transition-all font-medium"
                       onClick={() => setIsSurfariModalOpen(true)}
                     >
-                      Aprende más <span className="ml-1">→</span>
+                      Aprende más <span className="ml-auto">→</span>
                     </Button>
                   ) : index === 1 ? (
                     <Button
                       variant="ghost"
-                      className="text-orange-500 hover:text-orange-400 font-medium inline-flex items-center w-full justify-start"
+                      className="w-full justify-start text-orange-400 hover:text-orange-300 border border-orange-500/30 bg-gradient-to-r from-orange-500/10 to-orange-600/10 hover:from-orange-500/20 hover:to-orange-600/20 transition-all font-medium"
                       onClick={() => setIsSnorkelModalOpen(true)}
                     >
-                      Aprende más <span className="ml-1">→</span>
+                      Aprende más <span className="ml-auto">→</span>
                     </Button>
                   ) : (
                     <Button
                       variant="ghost"
-                      className="text-orange-500 hover:text-orange-400 font-medium inline-flex items-center w-full justify-start"
+                      className="w-full justify-start text-orange-400 hover:text-orange-300 border border-orange-500/30 bg-gradient-to-r from-orange-500/10 to-orange-600/10 hover:from-orange-500/20 hover:to-orange-600/20 transition-all font-medium"
                       onClick={() => setIsBikeModalOpen(true)}
                     >
-                      Aprende más <span className="ml-1">→</span>
+                      Aprende más <span className="ml-auto">→</span>
                     </Button>
                   )}
                 </div>
