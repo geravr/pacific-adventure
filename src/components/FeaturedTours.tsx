@@ -44,7 +44,7 @@ const FeaturedTours = () => {
     title: "Paraíso Submarino",
     subtitle: "Una Aventura de Snorkel",
     mainImage: "/snorkel-1.jpg",
-    thumbnails: ["/snorkel-1.jpg"],
+    thumbnails: ["/snorkel-1.jpg", "/snorkel-2.jpg", "/snorkel-3.jpg"],
     duration: "8 horas",
     level: "Todos los Niveles",
     group: "Acompañamiento Personalizado",
