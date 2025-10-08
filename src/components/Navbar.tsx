@@ -63,7 +63,7 @@ const Navbar = ({ sticky = true }: { sticky?: boolean }) => {
         <Link href="/about" className={`${isActive("/about") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Sobre Nosotros</Link>
         <Link href="/contact" className={`${isActive("/contact") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Contacto</Link>
       </div>
-      <Button asChild className="hidden md:inline-flex bg-gradient-to-r from-red-500 to-orange-500 hover:from-red-600 hover:to-orange-600 ml-4 md:ml-0 text-white font-bold py-3 px-6 rounded-full shadow-lg shadow-red-500/30 hover:shadow-xl hover:shadow-red-500/50 hover:scale-105 transition-all">
+      <Button asChild className="hidden md:inline-flex bg-gradient-to-r from-red-500 to-orange-500 hover:from-red-600 hover:to-orange-600 ml-4 md:ml-0 text-white font-bold py-3 px-6 rounded-full shadow-lg shadow-red-500/30 hover:shadow-xl hover:shadow-red-500/30 hover:scale-105 transition-all">
         <Link href="/book" className="flex items-center gap-2">
           <Calendar className="w-5 h-5" />
           Reserva Ahora
@@ -95,7 +95,7 @@ const Navbar = ({ sticky = true }: { sticky?: boolean }) => {
               <SheetClose asChild>
                 <Link href="/contact" className={`${isActive("/contact") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>Contacto</Link>
               </SheetClose>
-              <Button asChild className="bg-gradient-to-r from-red-500 to-orange-500 hover:from-red-600 hover:to-orange-600 w-full mt-2 text-white font-bold py-3 px-6 rounded-full shadow-lg shadow-red-500/30 hover:shadow-xl hover:shadow-red-500/50 hover:scale-105 transition-all">
+              <Button asChild className="bg-gradient-to-r from-red-500 to-orange-500 hover:from-red-600 hover:to-orange-600 w-full mt-2 text-white font-bold py-3 px-6 rounded-full shadow-lg shadow-red-500/30 hover:shadow-xl hover:shadow-red-500/30 hover:scale-105 transition-all">
                 <Link href="/book" className="flex items-center gap-2 justify-center">
                   <Calendar className="w-5 h-5" />
                   Reserva Ahora
