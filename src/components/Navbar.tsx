@@ -59,7 +59,7 @@ const Navbar = ({ sticky = true }: { sticky?: boolean }) => {
       </Link>
       <div className="hidden md:flex space-x-8 items-center">
         <Link href="/" className={`${isActive("/") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Inicio</Link>
-        <Link href="/servicios" className={`${isActive("/servicios") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Servicios</Link>
+        <Link href="/services" className={`${isActive("/services") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Servicios</Link>
         <Link href="/about" className={`${isActive("/about") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Sobre Nosotros</Link>
         <Link href="/contact" className={`${isActive("/contact") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Contacto</Link>
       </div>
@@ -87,7 +87,7 @@ const Navbar = ({ sticky = true }: { sticky?: boolean }) => {
                 <Link href="/" className={`${isActive("/") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>Inicio</Link>
               </SheetClose>
               <SheetClose asChild>
-                <Link href="/servicios" className={`${isActive("/servicios") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>Servicios</Link>
+                <Link href="/services" className={`${isActive("/services") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>Servicios</Link>
               </SheetClose>
               <SheetClose asChild>
                 <Link href="/about" className={`${isActive("/about") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>Sobre Nosotros</Link>

@@ -8,7 +8,7 @@ export default function Servicios() {
   return (
     <div className="min-h-screen bg-black text-white">
       <Hero
-        imageSrc="https://static.photos/nature/640x360/143"
+        imageSrc="/servicio-hero.jpg"
         title="Tu Aventura, a Tu Manera"
         subtitle="Expediciones guiadas, lecciones para dominar un nuevo deporte o el equipo para explorar por tu cuenta. Tenemos todo lo que necesitas."
         altText="Servicios Pacific Adventures"
