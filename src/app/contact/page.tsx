@@ -45,7 +45,7 @@ export default function Contact() {
       {/* Hero Section */}
       <section className="relative h-screen overflow-hidden">
         <Image
-          src="https://static.photos/nature/1920x1080/143"
+          src="/hero-contact.jpg"
           alt="Contacto Pacific Adventures"
           fill
           className="object-cover"
