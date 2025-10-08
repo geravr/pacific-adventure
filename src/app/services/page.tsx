@@ -51,8 +51,8 @@ export default function Servicios() {
                   <h3 className="text-2xl font-bold text-white mb-2">{service.title}</h3>
                   <p className="text-cyan-400 text-lg mb-4">{service.subtitle}</p>
                   <p className="text-gray-300 leading-relaxed mb-6">{service.description}</p>
-                  <Button asChild className="bg-gradient-to-r from-red-500 to-orange-500 hover:from-red-600 hover:to-orange-600 text-white font-bold py-3 px-6 rounded-full shadow-lg shadow-red-500/30 hover:shadow-xl hover:shadow-red-500/30 hover:scale-105 transition-all">
-                    <Link href={service.link}>{service.buttonText}</Link>
+                  <Button className="bg-gradient-to-r from-red-500 to-orange-500 hover:from-red-600 hover:to-orange-600 text-white font-bold py-3 px-6 rounded-full shadow-lg shadow-red-500/30 hover:shadow-xl hover:shadow-red-500/30 hover:scale-105 transition-all">
+                    {service.buttonText}
                   </Button>
                 </div>
               </div>
