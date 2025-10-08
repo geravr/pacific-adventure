@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { Compass, GraduationCap, Package } from "lucide-react";
+import { Compass, GraduationCap, Bike } from "lucide-react";
 import Hero from "@/components/Hero";
 
 export default function Servicios() {
@@ -22,7 +22,7 @@ export default function Servicios() {
       buttonText: "Descubre las Lecciones"
     },
     {
-      icon: Package,
+      icon: Bike,
       title: "Explora a Tu Ritmo",
       subtitle: "El Mejor Equipo a Tu Disposición",
       description: "Prefieres explorar por tu cuenta? Ofrecemos el mejor equipo de la región: bicicletas, tablas y equipos de snorkel de alta gama. Recoge en nuestra base y recibe consejos de expertos.",
