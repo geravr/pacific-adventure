@@ -6,6 +6,14 @@ import Link from "next/link";
 const Hero = () => {
   // La lógica de videos y estado de carga se movió al componente VideoCarouselBackground
 
+  const scrollToTours = (e: React.MouseEvent) => {
+    e.preventDefault();
+    const element = document.getElementById('tours');
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <section className="relative h-screen overflow-hidden">
       {/* Fondo de video con imagen de espera */}
@@ -46,6 +54,7 @@ const Hero = () => {
             <div className="mt-6 flex flex-row items-center justify-start gap-2">
               <Link
                 href="#tours"
+                onClick={scrollToTours}
                 className="inline-flex items-center gap-2 rounded-full bg-white/90 text-black px-4 py-2.5 font-medium shadow-lg backdrop-blur-md hover:bg-white transition"
               >
                 Ver Tours
