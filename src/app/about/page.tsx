@@ -9,7 +9,7 @@ export default function About() {
       {/* Hero Section */}
       <section className="relative h-screen overflow-hidden">
         <Image
-          src="https://static.photos/nature/1920x1080/143"
+          src="/about-hero.jpg"
           alt="Equipo de Pacific Adventures"
           fill
           className="object-cover"
@@ -78,7 +78,7 @@ export default function About() {
             <div className="bg-gray-900 rounded-xl overflow-hidden shadow-lg">
               <div className="relative h-64">
                 <Image
-                  src="https://static.photos/nature/640x480/144"
+                  src="/perfil-fundador.jpg"
                   alt="Daniel Kosonoy"
                   fill
                   className="object-cover"
