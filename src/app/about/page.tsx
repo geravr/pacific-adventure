@@ -2,31 +2,17 @@ import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Heart, Compass } from "lucide-react";
+import Hero from "@/components/Hero";
 
 export default function About() {
   return (
     <div className="min-h-screen bg-black text-white">
-      {/* Hero Section */}
-      <section className="relative h-screen overflow-hidden">
-        <Image
-          src="/about-hero.jpg"
-          alt="Equipo de Pacific Adventures"
-          fill
-          className="object-cover"
-          priority
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
-        <div className="absolute bottom-20 md:bottom-24 z-10 text-white w-full px-4 md:px-8">
-          <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-3xl md:text-5xl font-bold mb-4 leading-tight tracking-tight">
-              Nuestra Aventura: Conoce al Equipo de Pacific Adventures
-            </h1>
-            <p className="text-lg md:text-xl text-white/90 drop-shadow">
-              La historia detrás de nuestra pasión por la naturaleza de la Costalegre.
-            </p>
-          </div>
-        </div>
-      </section>
+      <Hero
+        imageSrc="/about-hero.jpg"
+        title="Nuestra Aventura: Conoce al Equipo de Pacific Adventures"
+        subtitle="La historia detrás de nuestra pasión por la naturaleza de la Costalegre."
+        altText="Equipo de Pacific Adventures"
+      />
 
       {/* Nuestra Historia */}
       <section className="py-16 px-4 md:px-8 bg-black">

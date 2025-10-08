@@ -13,6 +13,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
 import { toast } from "sonner";
 import { Phone, Mail, MapPin, Clock, Instagram, Facebook } from "lucide-react";
+import Hero from "@/components/Hero";
 
 const contactSchema = z.object({
   name: z.string().min(1, "El nombre es requerido"),
@@ -42,27 +43,12 @@ export default function Contact() {
 
   return (
     <div className="min-h-screen bg-black text-white">
-      {/* Hero Section */}
-      <section className="relative h-screen overflow-hidden">
-        <Image
-          src="/hero-contact.jpg"
-          alt="Contacto Pacific Adventures"
-          fill
-          className="object-cover"
-          priority
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
-        <div className="absolute bottom-20 md:bottom-24 z-10 text-white w-full px-4 md:px-8">
-          <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-3xl md:text-5xl font-bold mb-4 leading-tight tracking-tight">
-              Contacto: ¡Hablemos de tu Aventura!
-            </h1>
-            <p className="text-lg md:text-xl text-white/90 drop-shadow">
-              Estamos aquí para hacer realidad tus sueños de exploración en la Costalegre.
-            </p>
-          </div>
-        </div>
-      </section>
+      <Hero
+        imageSrc="/hero-contact.jpg"
+        title="Contacto: ¡Hablemos de tu Aventura!"
+        subtitle="Estamos aquí para hacer realidad tus sueños de exploración en la Costalegre."
+        altText="Contacto Pacific Adventures"
+      />
 
       {/* Main Content */}
       <section className="py-16 px-4 md:px-8 bg-black">
