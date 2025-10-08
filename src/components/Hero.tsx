@@ -3,7 +3,7 @@
 import VideoCarouselBackground from "./ui/VideoCarouselBackground";
 import Link from "next/link";
 
-const HomeHero = () => {
+const Hero = () => {
   // La lógica de videos y estado de carga se movió al componente VideoCarouselBackground
 
   return (
