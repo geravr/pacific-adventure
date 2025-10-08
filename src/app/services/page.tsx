@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { Compass, GraduationCap, Bike } from "lucide-react";
+import { Compass, GraduationCap, Package } from "lucide-react";
 import Hero from "@/components/Hero";
 
 export default function Servicios() {
@@ -17,12 +17,12 @@ export default function Servicios() {
       icon: GraduationCap,
       title: "Aprende y Domina",
       subtitle: "Tus Primeros Pasos en la Aventura",
-      description: "¿Quieres aprender a surfear o hacer paddleboard? Nuestros instructores certificados ofrecen lecciones personalizadas en un ambiente seguro y divertido.",
+      description: "¿Quieres aprender a surfear o hacer paddleboard? Nuestros instructores certificados ofrecen lecciones personalizadas en un ambiente seguro y divertido. Construye confianza y habilidades desde el primer día.",
       link: "/contact",
       buttonText: "Descubre las Lecciones"
     },
     {
-      icon: Bike,
+      icon: Package,
       title: "Explora a Tu Ritmo",
       subtitle: "El Mejor Equipo a Tu Disposición",
       description: "Prefieres explorar por tu cuenta? Ofrecemos el mejor equipo de la región: bicicletas, tablas y equipos de snorkel de alta gama. Recoge en nuestra base y recibe consejos de expertos.",

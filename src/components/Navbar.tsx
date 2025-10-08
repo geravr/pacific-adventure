@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { useIsMobile } from "@/hooks/use-mobile";
-import { Menu, Calendar, Home, Briefcase, Users, Mail } from "lucide-react";
+import { Menu, Calendar } from "lucide-react";
 import { usePathname } from "next/navigation";
 import {
   Sheet,
@@ -58,22 +58,10 @@ const Navbar = ({ sticky = true }: { sticky?: boolean }) => {
         </div>
       </Link>
       <div className="hidden md:flex space-x-8 items-center">
-        <Link href="/" className={`flex items-center gap-2 ${isActive("/") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>
-          <Home className="w-4 h-4" />
-          Inicio
-        </Link>
-        <Link href="/services" className={`flex items-center gap-2 ${isActive("/services") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>
-          <Briefcase className="w-4 h-4" />
-          Servicios
-        </Link>
-        <Link href="/about" className={`flex items-center gap-2 ${isActive("/about") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>
-          <Users className="w-4 h-4" />
-          Sobre Nosotros
-        </Link>
-        <Link href="/contact" className={`flex items-center gap-2 ${isActive("/contact") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>
-          <Mail className="w-4 h-4" />
-          Contacto
-        </Link>
+        <Link href="/" className={`${isActive("/") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Inicio</Link>
+        <Link href="/services" className={`${isActive("/services") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Servicios</Link>
+        <Link href="/about" className={`${isActive("/about") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Sobre Nosotros</Link>
+        <Link href="/contact" className={`${isActive("/contact") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Contacto</Link>
       </div>
       <Button asChild className="hidden md:inline-flex bg-gradient-to-r from-red-500 to-orange-500 hover:from-red-600 hover:to-orange-600 ml-4 md:ml-0 text-white font-bold py-3 px-6 rounded-full shadow-lg shadow-red-500/30 hover:shadow-xl hover:shadow-red-500/30 hover:scale-105 transition-all">
         <Link href="/book" className="flex items-center gap-2">
@@ -96,28 +84,16 @@ const Navbar = ({ sticky = true }: { sticky?: boolean }) => {
             </SheetHeader>
             <div className="mt-4 flex flex-col space-y-4">
               <SheetClose asChild>
-                <Link href="/" className={`flex items-center gap-2 ${isActive("/") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>
-                  <Home className="w-5 h-5" />
-                  Inicio
-                </Link>
+                <Link href="/" className={`${isActive("/") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>Inicio</Link>
               </SheetClose>
               <SheetClose asChild>
-                <Link href="/services" className={`flex items-center gap-2 ${isActive("/services") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>
-                  <Briefcase className="w-5 h-5" />
-                  Servicios
-                </Link>
+                <Link href="/services" className={`${isActive("/services") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>Servicios</Link>
               </SheetClose>
               <SheetClose asChild>
-                <Link href="/about" className={`flex items-center gap-2 ${isActive("/about") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>
-                  <Users className="w-5 h-5" />
-                  Sobre Nosotros
-                </Link>
+                <Link href="/about" className={`${isActive("/about") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>Sobre Nosotros</Link>
               </SheetClose>
               <SheetClose asChild>
-                <Link href="/contact" className={`flex items-center gap-2 ${isActive("/contact") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>
-                  <Mail className="w-5 h-5" />
-                  Contacto
-                </Link>
+                <Link href="/contact" className={`${isActive("/contact") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>Contacto</Link>
               </SheetClose>
               <Button asChild className="bg-gradient-to-r from-red-500 to-orange-500 hover:from-red-600 hover:to-orange-600 w-full mt-2 text-white font-bold py-3 px-6 rounded-full shadow-lg shadow-red-500/30 hover:shadow-xl hover:shadow-red-500/30 hover:scale-105 transition-all">
                 <Link href="/book" className="flex items-center gap-2 justify-center">
