@@ -9,7 +9,7 @@ export default function Servicios() {
       icon: Compass,
       title: "Expediciones Guiadas",
       subtitle: "La Aventura Completa",
-      description: "Deja la planificación en nuestras manos expertas y dedícate solo a disfrutar. Nuestros tours guiados son experiencias inmersivas diseñadas para llevarte a los lugares más espectaculares y secretos de la Costalegre. Con guías locales que conocen cada ola, sendero y arrecife, te garantizamos seguridad, conocimiento y una aventura que superará tus expectativas.",
+      description: "Deja la planificación en nuestras manos y disfruta. Tours guiados a los lugares más espectaculares de la Costalegre con guías locales expertos. Seguridad y aventura garantizada.",
       link: "/tours",
       buttonText: "Ver Todos los Tours"
     },
@@ -17,7 +17,7 @@ export default function Servicios() {
       icon: GraduationCap,
       title: "Aprende y Domina",
       subtitle: "Tus Primeros Pasos en la Aventura",
-      description: "¿Siempre has querido surfear esa ola o deslizarte sobre el agua en un paddleboard? Nuestros instructores certificados están aquí para ayudarte. Ofrecemos lecciones personalizadas en un ambiente seguro, divertido y de apoyo. Nos enfocamos en construir tu confianza y darte las habilidades técnicas para que disfrutes del deporte desde el primer día.",
+      description: "¿Quieres aprender a surfear o hacer paddleboard? Nuestros instructores certificados ofrecen lecciones personalizadas en un ambiente seguro y divertido. Construye confianza y habilidades desde el primer día.",
       link: "/contact",
       buttonText: "Descubre las Lecciones"
     },
@@ -25,7 +25,7 @@ export default function Servicios() {
       icon: Package,
       title: "Explora a Tu Ritmo",
       subtitle: "El Mejor Equipo a Tu Disposición",
-      description: "Si prefieres la libertad de crear tu propia aventura, te ofrecemos el mejor equipo de la región. Todas nuestras bicicletas, tablas y equipos de snorkel son de marcas de alta gama y reciben mantenimiento constante para garantizar tu seguridad y rendimiento. Recoge tu equipo en nuestra base, recibe consejos de nuestros expertos sobre los mejores lugares para explorar por tu cuenta y lánzate a la aventura.",
+      description: "Prefieres explorar por tu cuenta? Ofrecemos el mejor equipo de la región: bicicletas, tablas y equipos de snorkel de alta gama. Recoge en nuestra base y recibe consejos de expertos.",
       link: "/contact",
       buttonText: "Ver Equipo en Renta"
     }
