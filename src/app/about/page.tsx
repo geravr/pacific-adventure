@@ -86,7 +86,7 @@ export default function About() {
             <div className="bg-gray-900 rounded-xl overflow-hidden shadow-lg">
               <div className="relative h-64">
                 <Image
-                  src="https://static.photos/nature/640x480/145"
+                  src="/perfil-guia.jpg"
                   alt="Guía Experta"
                   fill
                   className="object-cover"
