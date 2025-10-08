@@ -58,10 +58,10 @@ const Navbar = ({ sticky = true }: { sticky?: boolean }) => {
         </div>
       </Link>
       <div className="hidden md:flex space-x-8 items-center">
-        <Link href="/" className={`${isActive("/") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Inicio</Link>
-        <Link href="/services" className={`${isActive("/services") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Servicios</Link>
-        <Link href="/about" className={`${isActive("/about") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Sobre Nosotros</Link>
-        <Link href="/contact" className={`${isActive("/contact") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Contacto</Link>
+        <Link href="/" className={`${isActive("/") ? "text-orange-500 border-b-2 border-orange-500" : "hover:text-orange-500 hover:border-b-2 hover:border-orange-500"} transition-all font-semibold text-lg pb-1`}>Inicio</Link>
+        <Link href="/services" className={`${isActive("/services") ? "text-orange-500 border-b-2 border-orange-500" : "hover:text-orange-500 hover:border-b-2 hover:border-orange-500"} transition-all font-semibold text-lg pb-1`}>Servicios</Link>
+        <Link href="/about" className={`${isActive("/about") ? "text-orange-500 border-b-2 border-orange-500" : "hover:text-orange-500 hover:border-b-2 hover:border-orange-500"} transition-all font-semibold text-lg pb-1`}>Sobre Nosotros</Link>
+        <Link href="/contact" className={`${isActive("/contact") ? "text-orange-500 border-b-2 border-orange-500" : "hover:text-orange-500 hover:border-b-2 hover:border-orange-500"} transition-all font-semibold text-lg pb-1`}>Contacto</Link>
       </div>
       <Button asChild className="hidden md:inline-flex bg-gradient-to-r from-red-500 to-orange-500 hover:from-red-600 hover:to-orange-600 ml-4 md:ml-0 text-white font-bold py-3 px-6 rounded-full shadow-lg shadow-red-500/30 hover:shadow-xl hover:shadow-red-500/30 hover:scale-105 transition-all">
         <Link href="/book" className="flex items-center gap-2">
