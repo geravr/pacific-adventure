@@ -5,22 +5,12 @@ import { Clock, Waves, Users, ChevronLeft, ChevronRight, MapPin, Calendar, Star 
 import { Dialog, DialogContent, DialogTitle, DialogFooter } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
+import { Tour } from "./FeaturedTours";
 
 interface TourModalProps {
   isOpen: boolean;
   onOpenChange: (open: boolean) => void;
-  tour: {
-    title: string;
-    subtitle?: string;
-    mainImage: string;
-    thumbnails: string[];
-    duration: string;
-    level: string;
-    group: string;
-    description: string;
-    logistics: string[];
-    equipment: string[];
-  };
+  tour: Tour;
 }
 
 export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
@@ -106,9 +96,9 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
         </div>
         
         {/* Contenido Principal */}
-        <div className="p-6 md:p-8 overflow-y-auto flex-grow">
+        <div className="p-6 md:px-8 md:pb-8 md:pt-0 overflow-y-auto flex-grow">
           {/* Barra de Datos Clave */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8 bg-gray-800/50 p-4 rounded-lg">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-4 bg-gray-800/50 p-4 rounded-lg">
             <div className="flex items-center gap-3">
               <Clock className="w-8 h-8 p-1.5 bg-cyan-400/20 text-cyan-400 rounded-lg" />
               <div>
@@ -215,7 +205,7 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
         <DialogFooter className="p-6 md:p-8 pt-0 flex flex-col md:flex-row gap-4 items-center border-t border-gray-700 bg-gray-800/50 flex-shrink-0">
           <div className="flex items-center gap-2 text-gray-300 md:mr-auto">
             <Calendar className="w-5 h-5 text-cyan-400" />
-            <span>Disponibilidad: Lunes a Domingo</span>
+            <span><strong>Disponibilidad:</strong> {tour.availability || "N/A"}</span>
           </div>
           <Button className="w-full md:w-auto bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white text-lg font-semibold py-4 px-8 rounded-lg shadow-lg transition-all">
             ¡RESERVA TU LUGAR AHORA!
