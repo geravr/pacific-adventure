@@ -39,7 +39,7 @@ const Hero = () => {
               Tu próxima aventura en la naturaleza <span className="bg-clip-text text-transparent bg-gradient-to-r from-emerald-300 via-teal-200 to-cyan-300">Te Espera</span>
             </h1>
             <p className="max-w-xl text-left text-sm md:text-lg text-white/90 drop-shadow">
-              Déjanos guiarte a través de los destinos más impresionantes del Pacífico.
+              Déjanos guiarte a través de los destinos más impresionantes de la costalegre.
             </p>
 
             {/* CTA Buttons */}

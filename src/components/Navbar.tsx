@@ -4,9 +4,21 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
+import { useIsMobile } from "@/hooks/use-mobile";
+import { Menu } from "lucide-react";
+import {
+  Sheet,
+  SheetTrigger,
+  SheetContent,
+  SheetHeader,
+  SheetTitle,
+  SheetDescription,
+  SheetClose,
+} from "@/components/ui/sheet";
 
-const Navbar = ({ sticky = false }: { sticky?: boolean }) => {
+const Navbar = ({ sticky = true }: { sticky?: boolean }) => {
   const [scrolled, setScrolled] = useState(false);
+  const isMobile = useIsMobile();
 
   useEffect(() => {
     if (!sticky) {
@@ -22,15 +34,24 @@ const Navbar = ({ sticky = false }: { sticky?: boolean }) => {
   }, [sticky]);
 
   return (
-    <nav className={`${sticky ? "fixed" : "absolute"} top-0 w-full z-50 px-8 py-4 flex justify-between items-center transition-all duration-300 ${sticky && scrolled ? "bg-black/80 text-white shadow-lg backdrop-blur-sm" : "bg-transparent text-white"}`}>
+    <nav className={`${sticky ? "fixed" : "absolute"} top-0 w-full z-50 px-4 md:px-8 py-3 md:py-4 transition-all duration-300 ${sticky && scrolled ? "bg-black/80 text-white shadow-lg backdrop-blur-sm" : "bg-transparent text-white"}`}>
+      <div className="max-w-6xl mx-auto w-full flex justify-between items-center">
       <Link href="/">
-        <Image
-          src={sticky && scrolled ? "/logo-perfil-pacific-adventures.png" : "/logo-pacific-adventures.png"}
-          alt="Pacific Adventures"
-          width={sticky && scrolled ? 50 : 160}
-          height={sticky && scrolled ? 50 : 48}
-          className="object-contain transition-all duration-300"
-        />
+        <div className="flex items-center gap-2">
+          <Image
+            src={sticky && scrolled ? "/logo-perfil-pacific-adventures.png" : "/logo-pacific-adventures.png"}
+            alt="Pacific Adventures"
+            width={sticky && scrolled ? 50 : 160}
+            height={sticky && scrolled ? 50 : 48}
+            className="object-contain transition-all duration-300"
+          />
+          {isMobile && scrolled && (
+            <span className="flex flex-col">
+              <span className="text-white text-2xl font-semibold -mb-2 uppercase">Pacific</span>
+              <span className="text-red-500 text-2xl font-semibold uppercase">Adventures</span>
+            </span>
+          )}
+        </div>
       </Link>
       <div className="hidden md:flex space-x-8 items-center">
         <Link href="/" className="hover:text-orange-500 transition-colors">Inicio</Link>
@@ -38,9 +59,43 @@ const Navbar = ({ sticky = false }: { sticky?: boolean }) => {
         <Link href="/about" className="hover:text-orange-500 transition-colors">Sobre Nosotros</Link>
         <Link href="/contact" className="hover:text-orange-500 transition-colors">Contacto</Link>
       </div>
-      <Button asChild className="bg-orange-500 hover:bg-orange-600 ml-4 md:ml-0 text-white">
+      <Button asChild className="hidden md:inline-flex bg-orange-500 hover:bg-orange-600 ml-4 md:ml-0 text-white">
         <Link href="/book">Reserva Ahora</Link>
       </Button>
+      {/* Menú móvil */}
+      <div className="md:hidden">
+        <Sheet>
+          <SheetTrigger asChild>
+            <button aria-label="Abrir menú" className={`flex justify-center items-center rounded bg-white/10 text-white hover:bg-white/20 size-[48px] p-0`}>
+              <Menu className="w-9 h-9" />
+            </button>
+          </SheetTrigger>
+          <SheetContent side="right" className="bg-black/90 text-white">
+            <SheetHeader>
+              <SheetTitle>Menú</SheetTitle>
+              <SheetDescription>Explora el sitio</SheetDescription>
+            </SheetHeader>
+            <div className="mt-4 flex flex-col space-y-4">
+              <SheetClose asChild>
+                <Link href="/" className="text-lg hover:text-orange-500 transition-colors">Inicio</Link>
+              </SheetClose>
+              <SheetClose asChild>
+                <Link href="/tours" className="text-lg hover:text-orange-500 transition-colors">Tours</Link>
+              </SheetClose>
+              <SheetClose asChild>
+                <Link href="/about" className="text-lg hover:text-orange-500 transition-colors">Sobre Nosotros</Link>
+              </SheetClose>
+              <SheetClose asChild>
+                <Link href="/contact" className="text-lg hover:text-orange-500 transition-colors">Contacto</Link>
+              </SheetClose>
+              <Button asChild className="bg-orange-500 hover:bg-orange-600 w-full mt-2 text-white">
+                <Link href="/book">Reserva Ahora</Link>
+              </Button>
+            </div>
+          </SheetContent>
+        </Sheet>
+      </div>
+      </div>
     </nav>
   );
 };
