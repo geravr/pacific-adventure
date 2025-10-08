@@ -6,6 +6,7 @@ import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { useIsMobile } from "@/hooks/use-mobile";
 import { Menu } from "lucide-react";
+import { usePathname } from "next/navigation";
 import {
   Sheet,
   SheetTrigger,
@@ -19,6 +20,7 @@ import {
 const Navbar = ({ sticky = true }: { sticky?: boolean }) => {
   const [scrolled, setScrolled] = useState(false);
   const isMobile = useIsMobile();
+  const pathname = usePathname();
 
   useEffect(() => {
     if (!sticky) {
@@ -32,6 +34,8 @@ const Navbar = ({ sticky = true }: { sticky?: boolean }) => {
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
   }, [sticky]);
+
+  const isActive = (path: string) => pathname === path;
 
   return (
     <nav className={`${sticky ? "fixed" : "absolute"} top-0 w-full z-50 px-4 md:px-8 py-3 md:py-4 transition-all duration-300 ${sticky && scrolled ? "bg-black/80 text-white shadow-lg backdrop-blur-sm" : "bg-transparent text-white"}`}>
@@ -54,10 +58,10 @@ const Navbar = ({ sticky = true }: { sticky?: boolean }) => {
         </div>
       </Link>
       <div className="hidden md:flex space-x-8 items-center">
-        <Link href="/" className="hover:text-orange-500 transition-colors">Inicio</Link>
-        <Link href="/tours" className="hover:text-orange-500 transition-colors">Tours</Link>
-        <Link href="/about" className="hover:text-orange-500 transition-colors">Sobre Nosotros</Link>
-        <Link href="/contact" className="hover:text-orange-500 transition-colors">Contacto</Link>
+        <Link href="/" className={`${isActive("/") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Inicio</Link>
+        <Link href="/tours" className={`${isActive("/tours") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Tours</Link>
+        <Link href="/about" className={`${isActive("/about") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Sobre Nosotros</Link>
+        <Link href="/contact" className={`${isActive("/contact") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Contacto</Link>
       </div>
       <Button asChild className="hidden md:inline-flex bg-orange-500 hover:bg-orange-600 ml-4 md:ml-0 text-white">
         <Link href="/book">Reserva Ahora</Link>
@@ -77,16 +81,16 @@ const Navbar = ({ sticky = true }: { sticky?: boolean }) => {
             </SheetHeader>
             <div className="mt-4 flex flex-col space-y-4">
               <SheetClose asChild>
-                <Link href="/" className="text-lg hover:text-orange-500 transition-colors">Inicio</Link>
+                <Link href="/" className={`${isActive("/") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>Inicio</Link>
               </SheetClose>
               <SheetClose asChild>
-                <Link href="/tours" className="text-lg hover:text-orange-500 transition-colors">Tours</Link>
+                <Link href="/tours" className={`${isActive("/tours") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>Tours</Link>
               </SheetClose>
               <SheetClose asChild>
-                <Link href="/about" className="text-lg hover:text-orange-500 transition-colors">Sobre Nosotros</Link>
+                <Link href="/about" className={`${isActive("/about") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>Sobre Nosotros</Link>
               </SheetClose>
               <SheetClose asChild>
-                <Link href="/contact" className="text-lg hover:text-orange-500 transition-colors">Contacto</Link>
+                <Link href="/contact" className={`${isActive("/contact") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>Contacto</Link>
               </SheetClose>
               <Button asChild className="bg-orange-500 hover:bg-orange-600 w-full mt-2 text-white">
                 <Link href="/book">Reserva Ahora</Link>
