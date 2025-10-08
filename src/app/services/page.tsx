@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
+import { Compass, GraduationCap, Package } from "lucide-react";
 import Hero from "@/components/Hero";
 
 export default function Servicios() {
@@ -19,9 +20,12 @@ export default function Servicios() {
         <div className="max-w-6xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-3xl md:text-4xl font-bold mb-6 text-white">
-                Expediciones Guiadas: La Aventura Completa
-              </h2>
+              <div className="flex items-center gap-4 mb-6">
+                <Compass className="w-12 h-12 text-cyan-400" />
+                <h2 className="text-3xl md:text-4xl font-bold text-white">
+                  Expediciones Guiadas: La Aventura Completa
+                </h2>
+              </div>
               <p className="text-lg text-gray-300 leading-relaxed mb-8">
                 Deja la planificación en nuestras manos expertas y dedícate solo a disfrutar. Nuestros tours guiados son experiencias inmersivas diseñadas para llevarte a los lugares más espectaculares y secretos de la Costalegre. Con guías locales que conocen cada ola, sendero y arrecife, te garantizamos seguridad, conocimiento y una aventura que superará tus expectativas. Desde la adrenalina del surf hasta la exploración de paraísos submarinos, cada tour es una historia esperando ser vivida.
               </p>
@@ -72,14 +76,8 @@ export default function Servicios() {
       <section className="py-16 px-4 md:px-8 bg-gray-900">
         <div className="max-w-6xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="order-2 lg:order-1">
-              <Image
-                src="https://static.photos/nature/640x360/144"
-                alt="Lección de Surf"
-                width={640}
-                height={360}
-                className="rounded-lg object-cover w-full"
-              />
+            <div className="order-2 lg:order-1 flex justify-center">
+              <GraduationCap className="w-32 h-32 text-cyan-400" />
             </div>
             <div className="order-1 lg:order-2">
               <h2 className="text-3xl md:text-4xl font-bold mb-6 text-white">
@@ -111,14 +109,8 @@ export default function Servicios() {
                 <Link href="/contact">Ver Equipo en Renta</Link>
               </Button>
             </div>
-            <div>
-              <Image
-                src="https://static.photos/nature/640x360/145"
-                alt="Equipo en Renta"
-                width={640}
-                height={360}
-                className="rounded-lg object-cover w-full"
-              />
+            <div className="flex justify-center">
+              <Package className="w-32 h-32 text-cyan-400" />
             </div>
           </div>
         </div>
