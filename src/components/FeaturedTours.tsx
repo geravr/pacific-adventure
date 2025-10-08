@@ -163,21 +163,21 @@ const FeaturedTours = () => {
                   {/* Enhanced CTA Button */}
                   {index === 0 ? (
                     <Button
-                      className="w-full bg-gradient-to-r from-[#ff914d] to-[#ffde59] hover:from-[#ff914d]/90 hover:to-[#ffde59]/90 text-white font-medium transition-all"
+                      className="w-full bg-orange-500 hover:bg-orange-600 text-white font-medium transition-all"
                       onClick={() => setIsSurfariModalOpen(true)}
                     >
                       Ver detalles <span className="ml-auto">→</span>
                     </Button>
                   ) : index === 1 ? (
                     <Button
-                      className="w-full bg-gradient-to-r from-[#ff914d] to-[#ffde59] hover:from-[#ff914d]/90 hover:to-[#ffde59]/90 text-white font-medium transition-all"
+                      className="w-full bg-orange-500 hover:bg-orange-600 text-white font-medium transition-all"
                       onClick={() => setIsSnorkelModalOpen(true)}
                     >
                       Ver detalles <span className="ml-auto">→</span>
                     </Button>
                   ) : (
                     <Button
-                      className="w-full bg-gradient-to-r from-[#ff914d] to-[#ffde59] hover:from-[#ff914d]/90 hover:to-[#ffde59]/90 text-white font-medium transition-all"
+                      className="w-full bg-orange-500 hover:bg-orange-600 text-white font-medium transition-all"
                       onClick={() => setIsBikeModalOpen(true)}
                     >
                       Ver detalles <span className="ml-auto">→</span>

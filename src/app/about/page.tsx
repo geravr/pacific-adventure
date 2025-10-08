@@ -122,7 +122,7 @@ export default function About() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 px-4 md:px-8 bg-gradient-to-r from-[#ff914d] to-[#ffde59] text-center">
+      <section className="py-16 px-4 md:px-8 bg-gradient-to-r from-orange-500 to-orange-600 text-center">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">
             Ahora que nos conoces, la aventura te espera.
@@ -130,7 +130,7 @@ export default function About() {
           <p className="text-lg md:text-xl text-white/90 mb-8">
             Permítenos guiarte en una experiencia que recordarás para siempre.
           </p>
-          <Button asChild className="bg-white text-[#ff914d] hover:bg-gray-100 text-lg font-semibold py-4 px-8 rounded-lg shadow-lg transition-all">
+          <Button asChild className="bg-white text-orange-600 hover:bg-gray-100 text-lg font-semibold py-4 px-8 rounded-lg shadow-lg transition-all">
             <Link href="/tours">Explora Nuestros Tours</Link>
           </Button>
         </div>
