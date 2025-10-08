@@ -52,7 +52,7 @@ const Hero = () => {
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="opacity-80"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg>
               </Link>
               <Link
-                href="#contacto"
+                href="/contact"
                 className="inline-flex items-center gap-2 rounded-full px-4 py-2.5 font-medium border border-white/50 text-white/90 bg-white/5 backdrop-blur-md hover:bg-white/10 transition"
               >
                 Contáctanos

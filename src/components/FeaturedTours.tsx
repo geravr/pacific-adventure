@@ -116,7 +116,7 @@ const FeaturedTours = () => {
 
   return (
     <>
-      <section className="bg-black text-white py-16 px-4 md:px-8">
+      <section id="tours" className="bg-black text-white py-16 px-4 md:px-8">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">Tours Destacados</h2>
           <p className="text-center text-gray-300 mb-12 max-w-2xl mx-auto">Aventuras seleccionadas para el explorador moderno.</p>

@@ -64,7 +64,7 @@ const Navbar = ({ sticky = true }: { sticky?: boolean }) => {
         <Link href="/contact" className={`${isActive("/contact") ? "text-orange-500" : "hover:text-orange-500"} transition-all font-semibold text-lg pb-1`}>Contacto</Link>
       </div>
       <Button asChild className="hidden md:inline-flex bg-gradient-to-r from-red-500 to-orange-500 hover:from-red-600 hover:to-orange-600 ml-4 md:ml-0 text-white font-bold py-3 px-6 rounded-full shadow-lg shadow-red-500/30 hover:shadow-xl hover:shadow-red-500/30 hover:scale-105 transition-all">
-        <Link href="/book" className="flex items-center gap-2">
+        <Link href="/contact" className="flex items-center gap-2">
           <Calendar className="w-5 h-5" />
           Reserva Ahora
         </Link>
@@ -96,7 +96,7 @@ const Navbar = ({ sticky = true }: { sticky?: boolean }) => {
                 <Link href="/contact" className={`${isActive("/contact") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>Contacto</Link>
               </SheetClose>
               <Button asChild className="bg-gradient-to-r from-red-500 to-orange-500 hover:from-red-600 hover:to-orange-600 w-full mt-2 text-white font-bold py-3 px-6 rounded-full shadow-lg shadow-red-500/30 hover:shadow-xl hover:shadow-red-500/30 hover:scale-105 transition-all">
-                <Link href="/book" className="flex items-center gap-2 justify-center">
+                <Link href="/contact" className="flex items-center gap-2 justify-center">
                   <Calendar className="w-5 h-5" />
                   Reserva Ahora
                 </Link>
