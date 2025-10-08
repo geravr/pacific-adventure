@@ -17,7 +17,7 @@ export default function Servicios() {
       icon: GraduationCap,
       title: "Aprende y Domina",
       subtitle: "Tus Primeros Pasos en la Aventura",
-      description: "¿Quieres aprender a surfear o hacer paddleboard? Nuestros instructores certificados ofrecen lecciones personalizadas en un ambiente seguro y divertido. Construye confianza y habilidades desde el primer día.",
+      description: "¿Quieres aprender a surfear o hacer paddleboard? Nuestros instructores certificados ofrecen lecciones personalizadas en un ambiente seguro y divertido.",
       link: "/contact",
       buttonText: "Descubre las Lecciones"
     },
