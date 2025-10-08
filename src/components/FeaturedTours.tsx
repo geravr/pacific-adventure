@@ -124,7 +124,11 @@ const FeaturedTours = () => {
             {tours.map((tour, index) => (
               <div key={index} className="bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
                 {/* Hero Image with Overlay and Title */}
-                <div className="relative h-48 md:h-56 overflow-hidden">
+                <div className="relative h-48 md:h-56 overflow-hidden cursor-pointer hover:scale-105 transition-transform duration-300" onClick={() => {
+                  if (index === 0) setIsSurfariModalOpen(true);
+                  else if (index === 1) setIsSnorkelModalOpen(true);
+                  else setIsBikeModalOpen(true);
+                }}>
                   <Image
                     src={tour.mainImage}
                     alt={tour.title}
