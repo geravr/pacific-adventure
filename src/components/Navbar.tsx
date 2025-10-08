@@ -5,26 +5,30 @@ import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 
-const Navbar = () => {
+const Navbar = ({ sticky = false }: { sticky?: boolean }) => {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
+    if (!sticky) {
+      setScrolled(false);
+      return;
+    }
     const handleScroll = () => {
       setScrolled(window.scrollY > 0);
     };
     window.addEventListener("scroll", handleScroll);
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  }, [sticky]);
 
   return (
-    <nav className={`fixed top-0 w-full z-50 px-8 py-4 flex justify-between items-center transition-all duration-300 ${scrolled ? "bg-black/80 text-white shadow-lg backdrop-blur-sm" : "bg-transparent text-white"}`}>
+    <nav className={`${sticky ? "fixed" : "absolute"} top-0 w-full z-50 px-8 py-4 flex justify-between items-center transition-all duration-300 ${sticky && scrolled ? "bg-black/80 text-white shadow-lg backdrop-blur-sm" : "bg-transparent text-white"}`}>
       <Link href="/">
         <Image
-          src={scrolled ? "/logo-perfil-pacific-adventures.png" : "/logo-pacific-adventures.png"}
+          src={sticky && scrolled ? "/logo-perfil-pacific-adventures.png" : "/logo-pacific-adventures.png"}
           alt="Pacific Adventures"
-          width={scrolled ? 50 : 160}
-          height={scrolled ? 50 : 48}
+          width={sticky && scrolled ? 50 : 160}
+          height={sticky && scrolled ? 50 : 48}
           className="object-contain transition-all duration-300"
         />
       </Link>
