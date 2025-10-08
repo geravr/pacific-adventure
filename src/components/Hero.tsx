@@ -1,59 +1,21 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import Image from "next/image";
+import VideoCarouselBackground from "./ui/VideoCarouselBackground";
 
 const Hero = () => {
-  const [currentIndex, setCurrentIndex] = useState(0);
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentIndex((prev) => (prev + 1) % 3);
-    }, 4000);
-    return () => clearInterval(interval);
-  }, []);
+  // La lógica de videos y estado de carga se movió al componente VideoCarouselBackground
 
   return (
     <section className="relative h-screen flex items-center justify-center text-center px-4 overflow-hidden">
-      {/* Carrusel de fondos */}
-      <div className="absolute inset-0">
-        {/* Slide 0: Video surf */}
-        <video
-          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${
-            currentIndex === 0 ? "opacity-100" : "opacity-0"
-          }`}
-          src="/videos/surfing.mp4"
-          autoPlay
-          loop
-          muted
-          preload="auto"
-          playsInline
-        />
-        {/* Slide 1: Video de reef diving */}
-        <video
-          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${
-            currentIndex === 1 ? "opacity-100" : "opacity-0"
-          }`}
-          src="/videos/reef-diving.mp4"
-          autoPlay
-          loop
-          muted
-          preload="auto"
-          playsInline
-        />
-        {/* Slide 2: Video de mountain bike */}
-        <video
-          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${
-            currentIndex === 2 ? "opacity-100" : "opacity-0"
-          }`}
-          src="/videos/mountain-bike.mp4"
-          autoPlay
-          loop
-          muted
-          preload="auto"
-          playsInline
-        />
-      </div>
+      {/* Fondo de video con imagen de espera */}
+      <VideoCarouselBackground
+        videos={[
+          { src: "/videos/surfing.mp4" },
+          { src: "/videos/reef-diving.mp4" },
+          { src: "/videos/mountain-bike.mp4" },
+        ]}
+        placeholderImageSrc="/hero-home.jpg"
+      />
       {/* Gradiente de sombreado en la parte superior que se desvanece hasta la mitad */}
       <div className="absolute top-0 left-0 w-full h-[50vh] bg-gradient-to-b from-black/30 via-black/10 to-transparent z-5" />
       {/* Overlay uniforme para el resto de la sección */}
