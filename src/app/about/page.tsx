@@ -90,7 +90,7 @@ export default function About() {
                 <p className="text-gray-300 mb-4 leading-relaxed">
                   Nacido y criado en la costa de Melaque, Daniel Kosonoy ha surfeado estas olas desde que tiene memoria. Con más de 15 años de experiencia, su mayor pasión es encontrar la ola perfecta y compartir la emoción del surf con seguridad y respeto por el mar.
                 </p>
-                <blockquote className="text-orange-400 italic">
+                <blockquote className="text-red-400 italic">
                   "El océano nos da todo. Mi trabajo es simplemente presentárselos formalmente."
                 </blockquote>
               </div>
@@ -112,7 +112,7 @@ export default function About() {
                 <p className="text-gray-300 mb-4 leading-relaxed">
                   Biológa marina de formación y ciclista de montaña por pasión, Ana conoce la flora y fauna de la región como nadie. Su energía contagiosa y su profundo conocimiento del ecosistema hacen de cada tour una lección de naturaleza divertida y fascinante.
                 </p>
-                <blockquote className="text-orange-400 italic">
+                <blockquote className="text-red-400 italic">
                   "Cada sendero y cada arrecife tiene una historia que contar. Solo hay que saber escuchar."
                 </blockquote>
               </div>
@@ -122,7 +122,7 @@ export default function About() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 px-4 md:px-8 bg-gradient-to-r from-orange-500 to-orange-600 text-center">
+      <section className="py-16 px-4 md:px-8 bg-gradient-to-r from-red-500 to-orange-500 text-center">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">
             Ahora que nos conoces, la aventura te espera.
@@ -130,7 +130,7 @@ export default function About() {
           <p className="text-lg md:text-xl text-white/90 mb-8">
             Permítenos guiarte en una experiencia que recordarás para siempre.
           </p>
-          <Button asChild className="bg-white text-orange-600 hover:bg-gray-100 text-lg font-semibold py-4 px-8 rounded-lg shadow-lg transition-all">
+          <Button asChild className="bg-white text-red-600 hover:bg-gray-100 text-lg font-semibold py-4 px-8 rounded-lg shadow-lg transition-all">
             <Link href="/tours">Explora Nuestros Tours</Link>
           </Button>
         </div>
