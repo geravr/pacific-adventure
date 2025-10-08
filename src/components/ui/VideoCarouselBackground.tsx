@@ -106,13 +106,13 @@ export default function VideoCarouselBackground({
   }, [currentIndex]);
 
   return (
-    <div className={className ?? "absolute inset-0"}>
+    <div className={className ?? "absolute inset-0 overflow-hidden"}>
       {/* Videos */}
-      <div className="absolute inset-0 z-0">
+      <div className="absolute inset-0 z-0 overflow-hidden">
         {videos.map((video, idx) => (
           <video
             key={video.src}
-            className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ${
+            className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 scale-[1.05] ${
               currentIndex === idx ? "opacity-100" : "opacity-0"
             }`}
             src={video.src}
@@ -130,14 +130,14 @@ export default function VideoCarouselBackground({
 
       {/* Imagen de espera */}
       {!isReady && (
-        <div className="absolute inset-0 z-[1]">
+        <div className="absolute inset-0 z-[1] overflow-hidden">
           <div className="relative w-full h-full">
             <Image
               src={placeholderImageSrc}
               alt="Hero placeholder"
               fill
               priority
-              className="object-cover"
+              className="object-cover scale-[1.05]"
             />
           </div>
         </div>
