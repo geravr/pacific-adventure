@@ -63,7 +63,7 @@ const Navbar = ({ sticky = true }: { sticky?: boolean }) => {
         <Link href="/about" className={`${isActive("/about") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Sobre Nosotros</Link>
         <Link href="/contact" className={`${isActive("/contact") ? "text-orange-500" : "hover:text-orange-500"} transition-colors`}>Contacto</Link>
       </div>
-      <Button asChild className="hidden md:inline-flex bg-gradient-to-r from-red-500 to-orange-500 hover:from-red-600 hover:to-orange-600 ml-4 md:ml-0 text-white">
+      <Button asChild className="hidden md:inline-flex bg-gradient-to-r from-red-500 to-orange-500 hover:from-red-600 hover:to-orange-600 ml-4 md:ml-0 text-white px-6 py-3">
         <Link href="/book">Reserva Ahora</Link>
       </Button>
       {/* Menú móvil */}
@@ -92,7 +92,7 @@ const Navbar = ({ sticky = true }: { sticky?: boolean }) => {
               <SheetClose asChild>
                 <Link href="/contact" className={`${isActive("/contact") ? "text-orange-500" : "text-lg hover:text-orange-500"} transition-colors`}>Contacto</Link>
               </SheetClose>
-              <Button asChild className="bg-gradient-to-r from-red-500 to-orange-500 hover:from-red-600 hover:to-orange-600 w-full mt-2 text-white">
+              <Button asChild className="bg-gradient-to-r from-red-500 to-orange-500 hover:from-red-600 hover:to-orange-600 w-full mt-2 text-white py-4">
                 <Link href="/book">Reserva Ahora</Link>
               </Button>
             </div>
