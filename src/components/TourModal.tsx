@@ -116,8 +116,8 @@ export function TourModal({ isOpen, onOpenChange, tour }: TourModalProps) {
             <div className="flex items-center gap-3">
               <Users className="w-8 h-8 p-1.5 bg-cyan-400/20 text-cyan-400 rounded-lg" />
               <div>
-                <p className="text-xs text-gray-400">Grupo</p>
-                <p className="font-medium">{tour.group}</p>
+                <p className="text-xs text-gray-400">Capacidad</p>
+                <p className="font-medium">{tour.capacity}</p>
               </div>
             </div>
             <div className="flex items-center gap-3">

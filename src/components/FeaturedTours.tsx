@@ -15,7 +15,7 @@ export interface Tour {
   thumbnails: string[];
   duration: string;
   level: string;
-  group: string;
+  capacity: string;
   logistics: string[];
   equipment: string[];
   availability: string;
@@ -40,7 +40,7 @@ const FeaturedTours = () => {
     ],
     duration: "10 Horas",
     level: "Avanzado",
-    group: "Reducido",
+    capacity: "1-4 Personas",
     logistics: [
       "Transporte 4x4: Acceso a playas remotas y terrenos difíciles.",
       "Guía Experto: Un surfista local que conoce cada rincón de la costa.",
@@ -65,7 +65,7 @@ const FeaturedTours = () => {
     thumbnails: ["/snorkel-1.jpg", "/snorkel-2.jpg", "/snorkel-3.jpg"],
     duration: "8 horas",
     level: "Todos los Niveles",
-    group: "Acompañamiento Personalizado",
+    capacity: "2-6 Personas",
     logistics: [
       "Transporte Cómodo: Te recogemos y te llevamos de vuelta.",
       "Paseo en Embarcación: Disfruta de las vistas de la costa desde el mar.",
@@ -95,7 +95,7 @@ const FeaturedTours = () => {
     ],
     duration: "3.5 horas",
     level: "Todos los Niveles",
-    group: "Grupos pequeños",
+    capacity: "2-6 Personas",
     logistics: [
       "Bicicleta de Montaña Lista: Perfectamente ajustada y lista para rodar.",
       "Guía Local Amistoso: No solo te guiará por el camino, sino que te contará las historias del lugar.",
